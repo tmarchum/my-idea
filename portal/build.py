@@ -54,10 +54,12 @@ def main():
     subjects = []
     for sid, short, color in SUBJECTS:
         f = RES / f"{sid}.json"
-        if not f.exists():
+        if f.exists():
+            s = json.loads(f.read_text())
+        else:
             print("missing", f)
-            continue
-        s = json.loads(f.read_text())
+            s = dict(name=short, overview="התוכן למקצוע הזה עדיין בהכנה ויתווסף בקרוב.",
+                     questionnaires=[], mikud={}, past_exams=[], study=[], practice=[])
         s.update(id=sid, short=short, color=color)
         subjects.append(s)
     have = {s["id"] for s in subjects}
