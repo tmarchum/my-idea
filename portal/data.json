@@ -92,12 +92,12 @@
   },
   {
    "date": "2027-01-21",
-   "time": "",
+   "time": "12:00",
    "subject": "english4",
    "session": "winter",
    "label": "אנגלית — יום ב׳",
    "note": "",
-   "codes": ""
+   "codes": "16382"
   },
   {
    "date": "2027-01-25",
@@ -164,12 +164,12 @@
   },
   {
    "date": "2027-05-31",
-   "time": "",
+   "time": "2027-",
    "subject": "english4",
    "session": "summer",
    "label": "אנגלית (חלק מהשאלונים)",
    "note": "ביום זה גם אנגלית ודיפלומטיה",
-   "codes": ""
+   "codes": "16382"
   },
   {
    "date": "2027-06-01",
@@ -232,7 +232,7 @@
    "session": "moedB",
    "label": "מועד ב׳ — אנגלית",
    "note": "",
-   "codes": ""
+   "codes": "16382"
   },
   {
    "date": "2027-07-08",
@@ -551,14 +551,308 @@
    "color": "#2457c5"
   },
   {
-   "name": "אנגלית",
-   "overview": "התוכן למקצוע הזה עדיין בהכנה ויתווסף בקרוב.",
-   "questionnaires": [],
-   "mikud": {},
-   "past_exams": [],
-   "study": [],
-   "practice": [],
    "id": "english4",
+   "name": "אנגלית 4 נקודות",
+   "overview": "בגרות באנגלית ברמת 4 נקודות מורכבת מארבעה רכיבים (זהים בממ\"ד ובממלכתי): Module C – שאלון 16382 (27%), Module E – שאלון 16471 (27%), Module D – תוכנית ספרות פנימית 16483 (26%, 100% ציון בית ספרי), ובחינה בעל פה ממוחשבת COBE – 16486 (20%). בשאלונים C ו־E הציון הוא 70% בחינה חיצונית + 30% ציון שנתי (שבו נכללת גם עבודת הפרויקט). מאז 2026 מותר להתחיל להיבחן בשאלונים הכתובים כבר בחורף כיתה י\"א; ההמלצה היא להתחיל ב־Module C (חורף או קיץ י\"א), ואילו Module E מומלץ בקיץ י\"א או בי\"ב (הפיקוח לא ממליץ על E בחורף י\"א). ה־COBE מותר רק מחורף כיתה י\"ב, וציון הספרות מדווח מחורף י\"ב.",
+   "questionnaires": [
+    {
+     "code": "16382",
+     "name": "Module C – הבנת הנקרא (70%) + מטלת כתיבה (30%)",
+     "grade11": true,
+     "kind": "external",
+     "duration": "1:30",
+     "winter": "2027-01-21 12:00",
+     "summer": "2027-05-31/2027-06-01",
+     "moedB": "2027-07-07",
+     "notes": "27% מהציון הסופי (70% בחינה, 30% ציון שנתי). השאלון הכתוב הראשון שמומלץ להיבחן בו – בדרך כלל בכיתה י\"א. מותר מילון מהרשימה המאושרת. בקיץ תשפ\"ז האנגלית ב־31.5 וב־1.6 – החלוקה לפי שאלון טרם אומתה."
+    },
+    {
+     "code": "16471",
+     "name": "Module E – הבנת הנקרא (70%) + אוצר מילים (30%), מתכונת חדשה",
+     "grade11": false,
+     "kind": "external",
+     "duration": "1:15",
+     "winter": "2027-01-20 14:00",
+     "summer": "2027-05-31/2027-06-01",
+     "moedB": "2027-07-07",
+     "notes": "27% מהציון הסופי (70% בחינה, 30% ציון שנתי). אפשרי בקיץ י\"א, אך הפיקוח ממליץ לסיים את השאלון הכתוב האחרון בי\"ב ולא להיבחן ב־E בחורף י\"א. אין מילון – יש מילון מונחים (glossary) למילים שאינן ברשימות."
+    },
+    {
+     "code": "16483",
+     "name": "Module D – תוכנית ספרות (פנימי)",
+     "grade11": false,
+     "kind": "internal",
+     "duration": null,
+     "winter": null,
+     "summer": null,
+     "moedB": null,
+     "notes": "26% מהציון; 100% ציון בית ספרי: 80% ספרות (3 סיפורים קצרים ו־3 שירים מהרשימה המאושרת) + 20% קריאה מורחבת (4 דוחות קריאה). נלמד לפחות שנתיים (כולל י\"א); הציון מדווח רק מחורף י\"ב. (16484 הוא Module D לנבחנים אקסטרניים בלבד.)"
+    },
+    {
+     "code": "16486",
+     "name": "COBE – בחינה בעל פה ממוחשבת",
+     "grade11": false,
+     "kind": "external",
+     "duration": null,
+     "winter": null,
+     "summer": null,
+     "moedB": null,
+     "notes": "20% מהציון (70% בחינה + 30% ציון שנתי). מותר להיבחן רק מחורף כיתה י\"ב. כוללת שאלות אישיות, הצגת הפרויקט ושיחה עליו, וקטע וידאו עם שאלות (הבנת הנשמע). הפרויקט חייב להסתיים לפני הבחינה."
+    }
+   ],
+   "mikud": {
+    "status": "official_2027",
+    "title": "Bagrut Mikud for 2027 – מיקוד אנגלית, מועדי תשפ\"ז (ללא שינוי מ־2026)",
+    "url": "https://meyda.education.gov.il/files/portal_talmidim/mikud/2027/english.pdf",
+    "year": "תשפ\"ז",
+    "items": [
+     "Module C (16382), חלק הבנת הנקרא: נכללים מאמרים/דיווחים (תיאוריים, אינפורמטיביים, אישיים). לא נכללים: ביקורת ספר/סרט, ראיון, מכתב.",
+     "Module C, חלק הכתיבה: חיבור דעה בלבד (אפשר לשלב תיאור כדי לנמק). לא נכללים: סיפור ומכתב לא רשמי.",
+     "Module C – נושא החיבור יילקח מתוך רשימה סגורה של 19 נושאי דעה, בעיקר על בית הספר וחיי בני נוער: למידה בבית מול בבית הספר, חשיבות הילדות, פרויקט סביבתי בבית הספר, טיולים שנתיים (חובה? יותר טיולים?), עבודה אחרי שעות הלימודים, שיפור בית הספר, חשיבות לימוד האנגלית, שפה נוספת שהייתם רוצים לדעת, דגש יתר על מבחנים וציונים, אישיות מפורסמת שתרצו שתרצה בבית הספר, התנדבות חובה לתלמידי תיכון, הדרך הטובה לבלות חופשה, שבוע לימודים של חמישה ימים במקום שישה, התחלת יום הלימודים מאוחר יותר, מניעת העתקות, גיל מתאים לטלפון נייד, מצלמות במקומות ציבוריים, העלאת גיל רישיון הנהיגה ל־19.",
+     "Module E (16471), חלק הבנת הנקרא: מאמרים/דיווחים (תיאוריים, אינפורמטיביים, אישיים). לא נכללים: ביקורת ספר/סרט, ראיון, מכתב.",
+     "Module E, חלק אוצר המילים: Band I, Band II, ו־Band III (core 1) – רשימות A, B, C ו־D. לא נכלל: Band III (core 2).",
+     "Module D (ספרות, 16483) ו־COBE – לפי דרישות התוכנית הרגילות (המיקוד הכתוב מתייחס לשאלונים החיצוניים)."
+    ],
+    "notes": "בעמוד המיקוד של הפיקוח על האנגלית נכתב 'Bagrut Mikud for 2027 (unchanged from 2026)', והקובץ הרשמי לשנת 2027 נמצא בכתובת שלמעלה. שימו לב: במכתב עדכונים מנובמבר 2024 צומצמה רשימת נושאי הכתיבה ל־7 בלבד לשנת 2025; במיקוד 2027 מופיעה שוב רשימה של 19 נושאים – יש לוודא עם המורה."
+   },
+   "past_exams": [
+    {
+     "code": "16382",
+     "label": "Module C – קיץ 2026 (תשפ\"ו) מועד ב",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2026/8/HEB/16382.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2026/8/pitron-016382-00-HEB.pdf"
+    },
+    {
+     "code": "16382",
+     "label": "Module C – קיץ 2026 (תשפ\"ו) מועד א",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/16382.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2026/6/pitron-016382-00-HEB.pdf"
+    },
+    {
+     "code": "16382",
+     "label": "Module C – חורף 2026 (תשפ\"ו)",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2026/1/HEB/16382.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2026/1/pitron-016382-00-HEB.pdf"
+    },
+    {
+     "code": "16382",
+     "label": "Module C – קיץ 2025 (תשפ\"ה) מועד ב",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2025/8/HEB/16382.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2025/8/pitron-016382-00-HEB.pdf"
+    },
+    {
+     "code": "16382",
+     "label": "Module C – קיץ 2025 (תשפ\"ה) מועד א",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2025/6/HEB/16382.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2025/6/pitron-016382-00-HEB.pdf"
+    },
+    {
+     "code": "16471",
+     "label": "Module E – קיץ 2026 (תשפ\"ו) מועד ב",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2026/8/HEB/16471.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2026/8/pitron-016471-00-HEB.pdf"
+    },
+    {
+     "code": "16471",
+     "label": "Module E – קיץ 2026 (תשפ\"ו) מועד א",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/16471.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2026/6/pitron-016471-00-HEB.pdf"
+    },
+    {
+     "code": "16471",
+     "label": "Module E – חורף 2026 (תשפ\"ו)",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2026/1/HEB/16471.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2026/1/pitron-016471-00-HEB.pdf"
+    },
+    {
+     "code": "16471",
+     "label": "Module E – קיץ 2025 (תשפ\"ה) מועד ב",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2025/8/HEB/16471.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2025/8/pitron-016471-00-HEB.pdf"
+    },
+    {
+     "code": "16471",
+     "label": "Module E – קיץ 2025 (תשפ\"ה) מועד א",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2025/6/HEB/16471.pdf",
+     "answers_url": "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2025/6/pitron-016471-00-HEB.pdf"
+    }
+   ],
+   "exam_structure": "Module C (16382): שעה וחצי. פרק ראשון – הבנת הנקרא (70 נק'): טקסט אחד באורך של עד כ־300 מילים (מאמר/דיווח) מחולק לפסקאות ממוספרות, ו־7–10 שאלות: שאלות אמריקאיות (הקיפו תשובה), 'סמנו √ ליד שתי התשובות הנכונות', השלמת משפט, ושאלות פתוחות קצרות. פרק שני – מטלת כתיבה (30 נק'): חיבור דעה של 70–90 מילים על נושא מתוך רשימת המיקוד. מותר מילון מהרשימה המאושרת (לעולים חדשים גם מילון דו־לשוני). ניקוד החיבור: תוכן וארגון 10, אוצר מילים 8, שימוש בשפה 8, מכניקה (כתיב ופיסוק) 4. Module E (16471): שעה ורבע, ללא מילון. פרק ראשון – הבנת הנקרא (70 נק'): טקסט של עד כ־400 מילים עם glossary למילים קשות, 7–10 שאלות (כולל נכון/לא נכון עם הצדקה מהטקסט). פרק שני – אוצר מילים (30 נק'): 5 שאלות; בכל אחת 6 מילים/צירופים ו־3 הגדרות, ויש להתאים 3 מילים להגדרות (2 נק' לכל התאמה). בשאלות הפתוחות לא מורידים נקודות על שגיאות כתיב, אך על שגיאות דקדוק אפשר לאבד נקודה עד שתיים בשאלה ב־Module C ועד 2–3 נקודות בשאלה ב־Module E (לפי ערך השאלה).",
+   "study": [
+    {
+     "title": "מבנה הבגרות ב־4 נקודות ותכנון שנים",
+     "points": [
+      "ארבעה רכיבים: Module C (27%), Module E (27%), Module D ספרות (26%) ו־COBE בעל פה (20%).",
+      "בכיתה י\"א נבחנים בדרך כלל ב־Module C (חורף או קיץ). את Module E מומלץ לעשות בקיץ י\"א או בי\"ב, ואת ה־COBE רק מחורף י\"ב.",
+      "ב־C וב־E הציון הסופי של השאלון = 70% בחינה חיצונית + 30% ציון שנתי, ולכן העבודה בכיתה ועבודת הפרויקט (20–30% מהשנתי) חשובות.",
+      "הפרויקט חייב להיות מוגש לפני בחינת ה־COBE, כי בבחינה מציגים אותו ומשוחחים עליו."
+     ]
+    },
+    {
+     "title": "אסטרטגיית קריאה לבחינה",
+     "points": [
+      "קראו קודם את הכותרת, את משפט הפתיחה של כל פסקה ואת השאלות – כך תדעו מה לחפש.",
+      "השאלות בדרך כלל מסודרות לפי סדר הטקסט, ולעיתים מפנות לפסקה (paragraph II) או לשורות מסוימות (lines 12–14). חפשו את התשובה רק שם.",
+      "קראו את הקטע הרלוונטי פעם שנייה לאט, וסמנו מילות מפתח מהשאלה (או מילים נרדפות להן) בטקסט.",
+      "אל תיתקעו על מילה לא מוכרת – נסו להבין מההקשר, ובשאלון C השתמשו במילון רק כשהמילה הכרחית לתשובה.",
+      "שימו לב לשעון: בשאלון C – כשעה להבנת הנקרא וכחצי שעה לחיבור; בשאלון E – כ־50 דקות לקריאה וכ־20 לאוצר המילים."
+     ]
+    },
+    {
+     "title": "סוגי השאלות ואיך עונים עליהן",
+     "points": [
+      "שאלה אמריקאית ('What do we learn from paragraph I?') – בודקת את הרעיון של הפסקה כולה. פסלו תשובות שנכונות רק לחלק מהפסקה או שלא מוזכרות בה בכלל.",
+      "'PUT A √ BY THE TWO CORRECT ANSWERS' – סמנו בדיוק שתי תשובות – לא יותר ולא פחות.",
+      "'COMPLETE THE SENTENCE' – המשפט שתכתבו חייב להתחבר דקדוקית להתחלה הנתונה (למשל אחרי 'They wanted the farmers to' – פועל בצורת הבסיס).",
+      "שאלה פתוחה – ענו בקצרה ובמדויק, במשפט אחד או שניים. מותר להשתמש במילים מהטקסט, אבל העתיקו רק את המידע הרלוונטי – הוספת מידע לא נכון או לא קשור עלולה להוריד נקודות.",
+      "'Give TWO answers' – כתבו שתי תשובות שונות זו מזו, לא את אותו רעיון בשתי ניסוחים.",
+      "נכון/לא נכון עם הצדקה (Module E) – סמנו נכון/לא נכון והעתיקו את המשפט או חלק המשפט מהטקסט שמוכיח זאת. בלי הצדקה מתאימה לא מקבלים את מלוא הנקודות."
+     ]
+    },
+    {
+     "title": "רעיון מרכזי, פרטים ומטרת הפסקה",
+     "points": [
+      "הרעיון המרכזי של פסקה הוא מה שכל המשפטים בה מסבירים או מפתחים; הפרטים (מספרים, דוגמאות, ציטוטים) תומכים בו.",
+      "שאלות כמו 'What is explained in lines 24–27?' מבקשות לזהות את תפקיד הקטע: להסביר סיבה (why), לתאר תהליך (how), לתת דוגמה, להציג בעיה או פתרון.",
+      "מילות שאלה: why – סיבה; how – דרך/אופן; what – מה; when – מתי; who – מי. ודאו שהתשובה עונה בדיוק על מילת השאלה.",
+      "ציטוטים של מומחים ('says Morley') בדרך כלל מסבירים או מנמקים את הטענה שלפניהם."
+     ]
+    },
+    {
+     "title": "מילות קישור (Discourse markers) – המפתח להבנת הטקסט",
+     "points": [
+      "ניגוד: however, but, although/though, while, on the other hand, despite – מה שבא אחריהן מנוגד למה שנאמר קודם. לאחר however מופיע לרוב הרעיון החשוב.",
+      "תוצאה/סיבה: so, therefore, as a result, that is why (תוצאה); because, since, due to, because of (סיבה).",
+      "הוספה: in addition, also, moreover, furthermore, as well as.",
+      "דוגמה: for example, for instance, such as, like.",
+      "רצף וזמן: first, then, later, finally, in recent years, nowadays, at first.",
+      "סיכום: in conclusion, to sum up, all in all."
+     ]
+    },
+    {
+     "title": "מילות הפניה (Reference words)",
+     "points": [
+      "כינויי גוף ורמיזה – it, they, them, this, these, that, such, one – מתייחסים למשהו שהוזכר לפניהם.",
+      "כדי למצוא למה 'this' מתייחס, קראו את המשפט הקודם במלואו; לעיתים 'this' מתייחס לרעיון שלם ולא למילה אחת.",
+      "'such' (כגון 'such parks') – מתייחס לסוג שתואר קודם בטקסט.",
+      "בשאלות פתוחות, החליפו מילות הפניה בשם המלא (לא 'it helps them' אלא 'the garden helps the students')."
+     ]
+    },
+    {
+     "title": "חיבור הדעה ב־Module C (70–90 מילים)",
+     "points": [
+      "מבנה מומלץ: משפט פתיחה עם עמדה ברורה (In my opinion... / I believe that...), שתי סיבות עם הסבר או דוגמה (First of all... Secondly...), משפט סיכום שחוזר על העמדה (To sum up...).",
+      "הישארו בדיוק בנושא ובתוך 70–90 המילים. חיבור שאינו בנושא עלול לקבל אפס על כל המטלה.",
+      "ניקוד (30): תוכן וארגון 10, אוצר מילים 8 (כולל צירופים כמו phrasal verbs ו־collocations), שימוש בשפה 8 (זמנים, סדר מילים, כינויים ומילות יחס), מכניקה 4 (כתיב, פיסוק, אותיות גדולות, בלי משפטים 'רצים' ללא נקודה).",
+      "ביטויי דעה: In my opinion, I strongly believe, I agree/disagree that, It seems to me that, On the one hand... on the other hand.",
+      "כתבו טיוטה בעמודים המיועדים לכך והעתיקו גרסה סופית בעמוד המיועד. השאירו 3 דקות לבדיקת זמנים, s בגוף שלישי יחיד וסימני פיסוק."
+     ]
+    },
+    {
+     "title": "נושאי הכתיבה במיקוד – הכנה מראש",
+     "points": [
+      "המיקוד ל־2027 כולל רשימה סגורה של 19 נושאי דעה. הכינו לכל נושא עמדה ושתי סיבות.",
+      "קבוצות נושאים: בית הספר (למידה מהבית, שינויים בבית הספר, יום לימודים מאוחר יותר, 5 ימי לימוד, מניעת העתקות, דגש על מבחנים וציונים, טיולים שנתיים, פרויקט סביבתי, מרצה אורח מפורסם); בני נוער (עבודה אחרי הלימודים, התנדבות, טלפון נייד – מאיזה גיל, רישיון נהיגה בגיל 19); שפות (חשיבות האנגלית, שפה נוספת); כללי (חשיבות הילדות, חופשה, מצלמות במקומות ציבוריים).",
+      "הכינו 'בנק' של סיבות שמתאימות להרבה נושאים: חיסכון בזמן, אחריות, בטיחות, הכנה לעתיד, בריאות, קשרים חברתיים, הצלחה בלימודים.",
+      "אוצר מילים שימושי: responsibility, independent, experience, opportunity, pressure, improve, develop, benefit, safety, waste time."
+     ]
+    },
+    {
+     "title": "אוצר מילים ל־Module E (Bands)",
+     "points": [
+      "החלק נבחן על Band I, Band II ו־Band III core 1 (רשימות A–D). הרשימות המלאות מופיעות באתר הפיקוח על האנגלית (Module E Vocabulary).",
+      "מבנה המטלה: 5 שאלות; בכל אחת 6 מילים או צירופים ו־3 הגדרות באנגלית. מתאימים 3 מתוך 6 (2 נק' לכל התאמה, 30 נק' סה\"כ). בכל שאלה כל המילים מאותו חלק דיבר (שמות עצם / פעלים / תארים / צירופים).",
+      "טכניקה: קראו קודם את ההגדרה, נסו לנחש את המילה, ורק אז חפשו ברשימה. התחילו מההתאמות הבטוחות ופסלו מילים.",
+      "למדו גם צירופים (chunks) ו־phrasal verbs, למשל: put off = לדחות, focus on = להתמקד ב־, take up = להתחיל (תחביב), leave out = להשמיט, mix up = לבלבל.",
+      "למדו כל מילה עם משפט דוגמה ועם חלק הדיבר שלה – ההגדרה בבחינה מנוסחת לפי חלק הדיבר (to... לפועל, a/an... לשם עצם)."
+     ]
+    },
+    {
+     "title": "מילון ו־glossary",
+     "points": [
+      "ב־Module C מותר להשתמש במילון אחד מתוך הרשימה המאושרת באתר הפיקוח על האנגלית ובאתר אגף הבחינות. עולים חדשים רשאים להשתמש גם במילון דו־לשוני.",
+      "ב־Module E אין מילון כלל. מילים שאינן ברשימות ה־Bands מסומנות בקו בטקסט ומתורגמות ב־glossary (כולל לעברית).",
+      "תרגלו בבית עם אותו מילון שתביאו לבחינה – חיפוש מהיר חוסך זמן יקר."
+     ]
+    },
+    {
+     "title": "דקדוק שימושי לתשובות ולחיבור",
+     "points": [
+      "Present Simple להרגלים ועובדות (she works, they live); Past Simple לאירועים שהסתיימו (they planted, he decided); Present Perfect לתוצאה עד עכשיו (have spread, has become).",
+      "גוף שלישי יחיד בהווה מקבל s: The garden produces vegetables.",
+      "סדר מילים בסיסי: נושא + פועל + מושא + מקום + זמן (I study English at school every day).",
+      "אחרי want/ask/tell someone – to + פועל (They asked the farmers to put camels...). אחרי can/should/must – פועל בלי to.",
+      "השתמשו בזמן של השאלה: שאלה בעבר (What did the scientists want?) → תשובה בעבר."
+     ]
+    },
+    {
+     "title": "הרכיבים הפנימיים: ספרות (Module D) ו־COBE",
+     "points": [
+      "ספרות: 3 סיפורים קצרים ו־3 שירים מתוך רשימה מאושרת (80%) + 4 דוחות קריאה (20%). חשוב לדעת לתאר דמות ורגשותיה ולנמק, להביע תגובה אישית ליצירה ולבחור קטע אהוב ולהסביר את הבחירה.",
+      "COBE (מחורף י\"ב): בחינה ממוחשבת – שאלות אישיות, הצגת הפרויקט ושיחה עליו, וצפייה בקטע וידאו עם שאלות. אפשר להתאמן בסימולציות הרשמיות שהפיקוח מפרסם בכל מועד.",
+      "שימו לב: אסור להתאמן על מערכת ה־COBE האמיתית עם תעודת הזהות – כניסה עם ת\"ז נחשבת כבחינה."
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "q": "Read the text and answer the questions.\n\nA GARDEN ON THE ROOF\nI. When the students at Hadar High School looked out of their classroom windows, they saw only grey roofs. Last year, a group of tenth graders decided to change that. With the help of their science teacher, Mr. Avrahami, they turned the flat roof of the school's sports hall into a vegetable garden.\nII. The project was not easy. First, the students had to make sure that the roof was strong enough to carry heavy boxes of soil. Then they had to find a way to bring water up to the plants. \"We used old plastic bottles to collect rainwater in the winter,\" explains Noa, one of the students. \"In the summer, a small pump does the job.\"\nIII. Today, the garden produces tomatoes, lettuce and herbs. Some of the vegetables are used in the school kitchen, and the rest are given to elderly people in the neighborhood. \"The garden has taught the students more than biology,\" says Mr. Avrahami. \"They learned how to plan, how to solve problems and how to work as a team.\"\n\n1. What do we learn from paragraph I? (circle)\n   i) Why the students did not like their teacher.\n   ii) What the students did with an unused space.\n   iii) How many students study at the school.\n   iv) Why the sports hall was closed.\n2. What TWO problems did the students have to solve? (paragraph II)\n3. COMPLETE THE SENTENCE: The vegetables that are not used in the school kitchen ______.\n4. According to Mr. Avrahami, what did the students learn? Give ONE answer.",
+     "a": "1. ii – הפסקה מספרת שהתלמידים הפכו את הגג השטוח (מקום שלא היה בו שימוש) לגינת ירקות. שאר התשובות לא מוזכרות.\n2. (1) They had to make sure the roof was strong enough to carry heavy boxes of soil. (2) They had to find a way to bring water up to the plants.\n3. ...are given to elderly people in the neighborhood.\n4. They learned how to plan / how to solve problems / how to work as a team (כל אחת מהשלוש מתקבלת).\nטיפ: בשאלה 2 שימו לב למילות הרצף First / Then – הן מסמנות את שתי הבעיות."
+    },
+    {
+     "q": "Read the text and answer the questions.\n\nWHY DO WE YAWN?\nI. Everybody yawns – babies, adults, and even dogs and cats. For a long time, people believed that we yawn because our bodies need more oxygen. However, when scientists tested this idea, they found that people who breathed extra oxygen did not yawn less.\nII. A newer theory says that yawning helps to cool the brain. When we take a deep breath during a yawn, the air cools the blood that flows to the brain. This may explain why people tend to yawn more in a cool room than in a very hot one: hot air cannot cool the brain.\nIII. Yawning is also \"contagious.\" If you see someone yawn, there is a good chance that you will yawn too. Researchers have found that this happens more often between family members and close friends than between strangers. Some scientists believe this shows that yawning is connected to our ability to understand other people's feelings.\n\n1. What did scientists discover when they tested the old idea about oxygen? (paragraph I)\n2. TRUE or FALSE? Copy the words from the text that support your answer: \"According to the newer theory, yawning warms the brain.\"\n3. In line \"Researchers have found that this happens more often...\", what does \"this\" refer to?\n4. What is paragraph III mainly about? (circle)\n   i) Why babies yawn more than adults.\n   ii) How yawning can pass from one person to another.\n   iii) Why strangers make us feel tired.\n   iv) How to stop yawning in class.",
+     "a": "1. They found that people who breathed extra oxygen did not yawn less (ולכן הרעיון הישן לא נתמך).\n2. FALSE – \"yawning helps to cool the brain.\"\n3. 'this' = the fact that when you see someone yawn, you yawn too (פיהוק 'מדבק'). מצאו את ההפניה במשפט הקודם.\n4. ii – כל הפסקה עוסקת בכך שפיהוק 'מדבק' ועובר מאדם לאדם.\nשימו לב למילה However בפסקה I – היא מציגה את הממצא שסותר את האמונה הישנה."
+    },
+    {
+     "q": "Read the text and answer the questions.\n\nMY YEARS AT THE FOOD BANK\nI. When I was fifteen, my mother suggested that I volunteer at our local food bank. I wasn't excited about the idea. I imagined long, boring hours of putting cans on shelves. But I agreed to try it for one month.\nII. On my first day, I was asked to pack boxes for families who could not afford to buy enough food. Each box had rice, oil, vegetables and a card with good wishes. Before the holidays, we packed more than three hundred boxes in a single evening. I was surprised to discover how fast the time passed when everyone worked together.\nIII. One month became two years. Today I am in charge of a group of new volunteers. I teach them how to pack the boxes and how to speak politely to the families who come to collect them. Volunteering has made me more patient, and it has shown me that small actions can make a big difference.\n\n1. How did the writer feel about volunteering at first, and why? (paragraph I)\n2. What do we learn from paragraph II? PUT A √ BY THE TWO CORRECT ANSWERS.\n   i) What was in each box.\n   ii) Why the families became poor.\n   iii) What surprised the writer.\n   iv) Who started the food bank.\n   v) How much each box cost.\n   vi) How many volunteers work there.\n3. COMPLETE THE SENTENCE: Today the writer ______.\n4. What has volunteering taught the writer? Give TWO answers from paragraph III.",
+     "a": "1. The writer wasn't excited about it, because he/she thought it would be long, boring hours of putting cans on shelves.\n2. i ✓ (rice, oil, vegetables and a card) ; iii ✓ (how fast the time passed when everyone worked together). השאר לא מוזכרים בפסקה.\n3. ...is in charge of a group of new volunteers / teaches new volunteers how to pack the boxes.\n4. (1) It has made the writer more patient. (2) It has shown the writer that small actions can make a big difference."
+    },
+    {
+     "q": "Read the text and answer the questions.\n\nWHEN THE NIGHT IS TOO BRIGHT\nI. In many cities, streetlights, advertisements and office buildings stay bright all night. Scientists call this \"light pollution,\" and they say it is a growing problem. According to one study, most people in the world now live under skies that are never completely dark.\nII. Light pollution affects animals. Young sea turtles, for example, find their way to the sea by following the light of the moon on the water. Bright lights near the beach can confuse them, so they walk towards the city instead. Birds that fly at night can also lose their way because of strong lights.\nIII. Light pollution may affect people, too. Our bodies need darkness to produce a hormone that helps us sleep. As a result, people who are exposed to bright light at night may find it harder to fall asleep.\nIV. Some cities have started to take action. They use streetlights that point down towards the ground, and they turn off the lights in public buildings after midnight. These steps also save money and energy.\n\n1. Why do young sea turtles sometimes walk towards the city? (paragraph II)\n2. COMPLETE THE SENTENCE: People who are exposed to bright light at night may find it harder to fall asleep because ______.\n3. What have some cities done to reduce light pollution? Give TWO answers from paragraph IV.\n4. What other benefit do these steps have?",
+     "a": "1. Because bright lights near the beach confuse them (they normally follow the light of the moon on the water to find the sea).\n2. ...our bodies need darkness to produce a hormone that helps us sleep.\n3. (1) They use streetlights that point down towards the ground. (2) They turn off the lights in public buildings after midnight.\n4. They save money and energy.\nשימו לב: As a result בפסקה III מחבר בין הסיבה (הגוף צריך חושך) לתוצאה (קושי להירדם)."
+    },
+    {
+     "q": "Read the advertisement and answer the questions.\n\nCODE YOUR SUMMER!\nJunior Coding Camp for students aged 14–17\nWhen: July 4 – July 22, Sunday to Thursday, 9:00–14:00\nWhere: The Science Center, Building B\nWhat you'll do:\n• Week 1 – build your own website\n• Week 2 – design a simple computer game\n• Week 3 – work in a team to create a phone app\nPrice: 1,200 NIS. Students who register before May 31 get 15% off!\nNo experience needed! Bring your own laptop. Don't have one? We can lend you a laptop for 50 NIS per week.\n\n1. What will students do in the second week of the camp?\n2. Dana registered on May 20. How much did she pay for the camp? Explain.\n3. TRUE or FALSE? Copy the words that support your answer: \"Only students who already know how to code can join the camp.\"\n4. Yossi doesn't have a laptop. What can he do, and how much extra will it cost him for the whole camp?",
+     "a": "1. They will design a simple computer game.\n2. She registered before May 31, so she got 15% off: 1,200 × 0.85 = 1,020 NIS.\n3. FALSE – \"No experience needed!\"\n4. He can borrow (rent) a laptop from the camp for 50 NIS per week. The camp lasts 3 weeks, so it will cost 3 × 50 = 150 NIS."
+    },
+    {
+     "q": "Read the interview and answer the questions.\n\nMEET MAYA, 16, NATIONAL YOUTH CHESS CHAMPION\nQ: When did you start playing chess?\nMaya: When I was seven. My grandfather taught me on a board that he made himself. At first I lost every game, but I loved the puzzles.\nQ: How do you prepare for a tournament?\nMaya: I study games played by famous players, and I solve puzzles every day. But I also go running. People are surprised, but a long game can last five hours, so you need to be physically fit, not just smart.\nQ: What advice do you have for beginners?\nMaya: Don't be afraid to lose. Every game you lose shows you a mistake you won't make again.\n\n1. Who taught Maya to play chess?\n2. Why does Maya go running as part of her preparation?\n3. What is Maya's advice to beginners? (circle)\n   i) Play only against easy opponents.\n   ii) Study chess for five hours a day.\n   iii) Losing helps you learn from your mistakes.\n   iv) Build your own chess board.",
+     "a": "1. Her grandfather.\n2. Because a long game can last five hours, so she needs to be physically fit (not just smart).\n3. iii – \"Every game you lose shows you a mistake you won't make again.\""
+    },
+    {
+     "q": "Vocabulary (Module E style). In each question, match THREE of the items 1–6 to the definitions.\n\n(A)\n1. a neighbor  2. a journey  3. a recipe  4. a skill  5. a crowd  6. a reward\n___ a large number of people together in one place\n___ instructions for preparing a dish\n___ something you receive because you did something good or worked hard\n\n(B)\n1. to borrow  2. to improve  3. to avoid  4. to require  5. to explore  6. to admit\n___ to make something better\n___ to stay away from someone or something\n___ to travel around a place in order to learn about it",
+     "a": "(A) 5 – a crowd ; 3 – a recipe ; 6 – a reward.\n(B) 2 – to improve ; 3 – to avoid ; 5 – to explore.\nתרגום לבדיקה: crowd = המון, recipe = מתכון, reward = פרס/גמול; improve = לשפר, avoid = להימנע, explore = לחקור/לסייר. המילים שלא נבחרו (neighbor = שכן, journey = מסע, skill = מיומנות; borrow = לשאול/ללוות, require = לדרוש, admit = להודות) – הן מסיחים."
+    },
+    {
+     "q": "Vocabulary (Module E style). In each question, match THREE of the items 1–6 to the definitions.\n\n(A)\n1. to give up  2. to look forward to  3. to find out  4. to take care of  5. to run out of  6. to turn down\n___ to discover information about something\n___ to have none of something left\n___ to stop trying to do something\n\n(B)\n1. ancient  2. curious  3. generous  4. narrow  5. exhausted  6. accurate\n___ very tired\n___ very old; from a long time ago\n___ happy to give money, time or help to others",
+     "a": "(A) 3 – to find out ; 5 – to run out of ; 1 – to give up.\n(B) 5 – exhausted ; 1 – ancient ; 3 – generous.\nתרגום: find out = לגלות, run out of = לגמור (שלא נשאר), give up = לוותר; look forward to = לצפות בקוצר רוח, take care of = לטפל ב־, turn down = לסרב. exhausted = מותש, ancient = עתיק, generous = נדיב; curious = סקרן, narrow = צר, accurate = מדויק."
+    },
+    {
+     "q": "Module C – Written Production (30 points). Write 70–90 words in English on the following topic (from the 2027 mikud list):\nDo you think it is a good idea for teenagers to have a job after school hours? Give reasons to explain your opinion.",
+     "a": "Model answer (87 words):\n\"In my opinion, having a job after school hours can be a good idea for teenagers, but only if it does not hurt their studies. First of all, working teaches young people responsibility. They have to arrive on time and listen to their boss. Secondly, they earn their own money, so they learn how to save it and spend it wisely. However, school must come first, so teenagers should work only a few hours a week. To sum up, a part-time job can help teenagers grow up.\"\n\nלמה זה עובד: (1) משפט פתיחה עם עמדה ברורה; (2) שתי סיבות מסומנות במילות קישור First of all / Secondly, כל אחת עם הסבר; (3) הסתייגות עם However שמראה חשיבה; (4) משפט סיכום To sum up. האורך בתוך 70–90 מילים, הזמנים נכונים (Present Simple), ויש צירופים טובים (arrive on time, spend it wisely, grow up, part-time job). בדקו אחרי הכתיבה: s בגוף שלישי, אותיות גדולות בתחילת משפט, נקודה בסוף כל משפט."
+    }
+   ],
+   "tips": [
+    "התחילו לתרגל עם 5 הבחינות האחרונות של Module C ובדקו את עצמכם מול ההצעה לפתרון הרשמית (הצעה לפתרון) שהמשרד מפרסם.",
+    "קראו קודם את השאלות ואז את הטקסט – כך תדעו מה לחפש בכל פסקה.",
+    "בשאלות פתוחות – ענו בקצרה ורק עם המידע הרלוונטי; אל תעתיקו פסקה שלמה.",
+    "ב־'Give TWO answers' – ודאו ששתי התשובות שונות באמת.",
+    "בחיבור – הכינו מראש עמדה ושתי סיבות לכל אחד מ־19 הנושאים במיקוד, וספרו מילים (70–90).",
+    "למדו בקביעות את רשימות ה־Bands (I, II, III core 1 – רשימות A–D) לקראת Module E, עם משפט דוגמה לכל מילה.",
+    "ב־Module C הביאו מילון מאושר שאתם מכירים; ב־Module E אין מילון – הסתמכו על ה־glossary ועל ההקשר.",
+    "בדקו את הזמן: בשאלון C (שעה וחצי) השאירו לפחות 30 דקות לחיבור."
+   ],
+   "sources": [
+    "https://meyda.education.gov.il/files/portal_talmidim/mikud/2027/english.pdf",
+    "https://pop.education.gov.il/tchumey_daat/english/chativa-elyona/bagrut-exam/mikud/",
+    "https://meyda.education.gov.il/files/pop/0files/english/Chativa-Elyona/Bagrut/updates/4pointsbooklet2025.pdf",
+    "https://meyda.education.gov.il/files/Pop/0files/english/Chativa-Elyona/BagrutClarrifications.pdf",
+    "https://meyda.education.gov.il/files/Pop/0files/english/Chativa-Elyona/Bagrut/BagrutUpdates25.pdf",
+    "https://pop.education.gov.il/tchumey_daat/english/chativa-elyona/bagrut-exam/cobe-oral-exam/",
+    "https://pop.education.gov.il/tchumey_daat/english/chativa-elyona/bagrut-exam/bagrut-archives/",
+    "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/16382.pdf",
+    "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/16471.pdf"
+   ],
    "short": "אנגלית",
    "color": "#0b7f70"
   },
@@ -855,14 +1149,312 @@
    "color": "#6d3fc6"
   },
   {
-   "name": "תלמוד / תושבע\"פ",
-   "overview": "התוכן למקצוע הזה עדיין בהכנה ויתווסף בקרוב.",
-   "questionnaires": [],
-   "mikud": {},
-   "past_exams": [],
-   "study": [],
-   "practice": [],
    "id": "talmud",
+   "name": "תלמוד (מסלול תלמוד, חמ\"ד) – גמרא",
+   "overview": "בתושבע\"פ חמ\"ד יש שני מסלולים: מסלול תושבע\"פ (שאלונים 5381 משנה, 5391 גמרא ועוד – נבחנים בחורף) ומסלול תלמוד, שבו לומדים בישיבות התיכוניות. במסלול תלמוד, יחידות החובה (3 יח\"ל): מבחן חיצוני בגמרא – שאלון 6381 (2 יח\"ל, 70% מ-3 יח\"ל), בקיץ של כיתה י\"א או י\"ב, ובתשפ\"ז על מסכת בבא מציעא; ועוד יחידה בהערכה חלופית – שאלון 6383 (30%: יחידת הלכה, או דפי גמרא נוספים + הלכה). לתגבור ל-5 יח\"ל: יחידת ההגבר 6281 (בתשפ\"ז–תשפ\"ח מסכת סוכה) והערכה חלופית 6283.",
+   "questionnaires": [
+    {
+     "code": "6381",
+     "name": "תלמוד – יחידת החובה (גמרא), מסכת בבא מציעא",
+     "grade11": true,
+     "kind": "external",
+     "duration": "2:30",
+     "winter": null,
+     "summer": "2027-06-14",
+     "moedB": null,
+     "notes": "נבחנים בקיץ כיתה י\"א או י\"ב. דף המפמ\"ר: ט' בסיוון תשפ\"ז, 14.6.2027. שימו לב: טיוטת לוח הקיץ (29.11.2026) מציינת 'תלמוד ותושבע\"פ' ב-9.5.2027 – יש לוודא את התאריך הסופי מול בית הספר/אגף הבחינות."
+    },
+    {
+     "code": "6383",
+     "name": "תלמוד – הערכה חלופית ביחידות החובה",
+     "grade11": true,
+     "kind": "internal",
+     "duration": null,
+     "winter": null,
+     "summer": null,
+     "moedB": null,
+     "notes": "30% מ-3 יח\"ל. אפשרות א: יחידת הלכה (במעגלי ההלכה מסלול תלמוד / צורבא מרבנן / חמדת ימים). אפשרות ב: 5 דפי גמרא עם רש\"י ו-12–15 תוספות שאינם במבחן החיצוני + 60 עמודי הלכה."
+    },
+    {
+     "code": "6281",
+     "name": "תלמוד – יחידת ההגבר (גמרא), מסכת סוכה",
+     "grade11": false,
+     "kind": "external",
+     "duration": "2:30",
+     "winter": null,
+     "summer": "2027-06-14",
+     "moedB": null,
+     "notes": "רק למגבירים ל-5 יח\"ל. תשפ\"ז–תשפ\"ח: מסכת סוכה – ב ע\"א–ג ע\"ב, כה ע\"א–לה ע\"א, לו ע\"ב–לט ע\"א, מא ע\"א–מב ע\"ב (16.5 דפים) + שאלה על יסודות תושב\"ע. המפקח ממליץ ללמוד בתשפ\"ז את ההגבר ובתשפ\"ח את החובה (בבא בתרא) – כלומר בישיבה מסוימת ייתכן שכיתה י\"א תיבחן דווקא ב-6281; יש לברר."
+    },
+    {
+     "code": "5391",
+     "name": "מסלול תושבע\"פ – גמרא (לא מסלול תלמוד)",
+     "grade11": false,
+     "kind": "external",
+     "duration": null,
+     "winter": "2027-01-14 13:00",
+     "summer": "2027-05-09",
+     "moedB": null,
+     "notes": "לבתי ספר במסלול תושבע\"פ (לא ישיבות בדרך כלל). לפי מסמך הפיקוח, מתשפ\"ז תוכנית שאלון 5391 היא במסכת בבא בתרא."
+    },
+    {
+     "code": "5381",
+     "name": "מסלול תושבע\"פ – משנה",
+     "grade11": false,
+     "kind": "external",
+     "duration": null,
+     "winter": "2027-01-14 13:00",
+     "summer": "2027-05-09",
+     "moedB": null,
+     "notes": "למסלול תושבע\"פ בלבד."
+    }
+   ],
+   "mikud": {
+    "status": "official_2027",
+    "title": "תוכנית הלימודים בגמרא מסלול תלמוד – מסכת בבא מציעא תשפ\"ז, יחידת החובה (6381) (אותו חומר כמו בתשפ\"ו) + דגשים פדגוגיים לשאלון 6381 תשפ\"ז",
+    "url": "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/sug6381-tashpav.pdf",
+    "year": "תשפ\"ז",
+    "items": [
+     "פרק ב' – אלו מציאות: כא ע\"א (משנה) – לג ע\"ב, כל הפרק (31 סוגיות; 5 שאלות בבחינה)",
+     "פרק ג' – המפקיד: לג ע\"ב (משנה) – מ ע\"א (עד משנת 'המפקיד פירות' כולל), וכן מב ע\"א (משנת 'המפקיד מעות') – מג ע\"א (3 שאלות בבחינה)",
+     "פרק ד' – הזהב: נח ע\"ב (משנה) – ס ע\"ב, סוף הפרק (הונאת דברים; 2 שאלות בבחינה)",
+     "סוגיות בעיון (4 מתוך 10 השאלות בחלק א' עוסקות בהן): יאוש שלא מדעת / שימוש ברכוש חברו שלא ברשותו; זוטו של ים; סימנים דאורייתא או דרבנן; שומר שמסר לשומר; תחילתו בפשיעה וסופו באונס (כולל מב ע\"א); כדרך השומרים (המפקיד מעות); הונאת דברים וגניבת דעת; תנורו של עכנאי – 'לא בשמים היא'",
+     "רשימת דיבורי תוספות מחייבת לכל עמוד (למשל: כא ע\"א 'וכמה', 'חצי קב'; כב ע\"א 'מר זוטרא'; כד ע\"ב 'לפנים משורת הדין'; לו ע\"א 'אין רצוני'; נט ע\"ב 'לא בשמים') – ראו קובץ התוכנית",
+     "חלק ב' – קטע גמרא שלא נלמד (אנסין)"
+    ],
+    "notes": "דף המפמ\"ר מציין שתוכנית תשפ\"ז זהה לתשפ\"ו (בבא מציעא), ולכן גם בחינת קיץ תשפ\"ו (6381) נכתבה על אותו חומר – התרגול הכי רלוונטי. לפי מסמך 'דגשים פדגוגיים 6381 תשפ\"ז': 10 שאלות בחלק א' (5 אלו מציאות, 3 המפקיד, 2 הזהב), עונים על 6 (84 נק'), וחלק ב' 4 מתוך 5 (16 נק'). (בדף המפמ\"ר מופיע גם נוסח '7 שאלות × 12' – המבחן בפועל בקיץ תשפ\"ו היה 6×14.) חוברת הסוגיות המלאה: באתר מכון משפטי ארץ (dintora.org) – לא נבדקה כאן."
+   },
+   "past_exams": [
+    {
+     "code": "6381",
+     "label": "קיץ 2026 (תשפ\"ו) – בבא מציעא (אותו חומר כמו תשפ\"ז)",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/6381.pdf",
+     "answers_url": "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/an-6381.pdf"
+    },
+    {
+     "code": "6381",
+     "label": "קיץ 2025 (תשפ\"ה) – בבא בתרא",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2025/6/HEB/6381.pdf",
+     "answers_url": "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/6381an.pdf"
+    },
+    {
+     "code": "6381",
+     "label": "קיץ 2024 (תשפ\"ד) – בבא בתרא",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2024/6/HEB/6381.pdf",
+     "answers_url": "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/ans6381.pdf"
+    },
+    {
+     "code": "6381",
+     "label": "קיץ 2023 (תשפ\"ג)",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2023/6/HEB/6381.pdf",
+     "answers_url": "https://meyda.education.gov.il/files/mazkirut_pedagogit/toshbammd/638183kt.pdf"
+    },
+    {
+     "code": "6381",
+     "label": "קיץ 2022 (תשפ\"ב)",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2022/6/HEB/6381.pdf",
+     "answers_url": "https://meyda.education.gov.il/files/mazkirut_pedagogit/toshbammd/638182kt.pdf"
+    },
+    {
+     "code": "6281",
+     "label": "קיץ 2026 (תשפ\"ו) – הגבר",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/6281.pdf",
+     "answers_url": "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/an-6281.pdf"
+    },
+    {
+     "code": "6281",
+     "label": "קיץ 2025 (תשפ\"ה) – הגבר",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2025/6/HEB/6281.pdf",
+     "answers_url": "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/6281an.pdf"
+    },
+    {
+     "code": "6281",
+     "label": "קיץ 2024 (תשפ\"ד) – הגבר",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2024/6/HEB/6281.pdf",
+     "answers_url": "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/sh6281.pdf"
+    },
+    {
+     "code": "6281",
+     "label": "קיץ 2023 (תשפ\"ג) – הגבר",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2023/6/HEB/6281.pdf",
+     "answers_url": null
+    },
+    {
+     "code": "6281",
+     "label": "קיץ 2022 (תשפ\"ב) – הגבר",
+     "url": "https://meyda.education.gov.il/sheeloney_bagrut/2022/6/HEB/6281.pdf",
+     "answers_url": null
+    }
+   ],
+   "exam_structure": "שאלון 6381, שעתיים וחצי, ללא חומר עזר (גם לא גמרא). פרק ראשון (84 נק'): 10 שאלות על דפי הגמרא, רש\"י, תוספות והסוגיות בעיון – עונים על 6, 14 נק' לכל שאלה; השאלות מחולקות לפי פרקים (5 – אלו מציאות, 3 – המפקיד, 2 – הזהב), ו-4 מהן על הסוגיות בעיון. כל שאלה בנויה מסעיפים: הסבר מקרה ודין, טעם הדין, דעות רש\"י ותוספות, טבלאות שיבוץ דינים, וקטע מפוסק/אחרון (למשל מחנה אפרים, יביע אומר) שיש להבין ולקשר לסוגיה. פרק שני (16 נק'): קטע גמרא שלא נלמד – עונים על 4 מתוך 5 שאלות (4 נק' לכל אחת). התאמות לבעלי לקויות למידה לפי דף המפמ\"ר: חלק א' – 6 שאלות × 14 נק', חלק ב' – 4 שאלות × 4 נק'.",
+   "study": [
+    {
+     "title": "משנת 'אלו מציאות שלו' (כא ע\"א) ויסודות דיני מציאה",
+     "points": [
+      "המשנה: מצא פירות מפוזרים, מעות מפוזרות, כריכות (אלומות) ברשות הרבים, עיגולי דבלה, ככרות של נחתום, מחרוזות של דגים, חתיכות בשר, גיזי צמר הבאות ממדינתן, אניצי פשתן ולשונות של ארגמן – הרי אלו שלו (דברי ר' מאיר).",
+      "הטעם הכללי: בחפץ שאין בו סימן הבעלים מתייאשים (אין להם דרך להוכיח בעלות), ולכן המוצא זוכה.",
+      "ר' יהודה: כל דבר שיש בו שינוי (כגון עיגול ובתוכו חרס, ככר ובתוכו מעות) – חייב להכריז. ר' שמעון בן אלעזר: כלי 'אנפוריא' (כלים חדשים שעוד לא שבעתן העין) – אינו חייב להכריז.",
+      "מושגי יסוד: סימן – פרט מזהה שבעל האבידה יכול למסור; 'סימן מובהק' (כגון נקב בצד אות פלונית) מול סימן רגיל; 'יאוש' – ויתור הבעלים על החפץ, המתיר את האבידה למוצא; 'מקום' כסימן; 'ספק הינוח' – כשלא ברור אם החפץ נפל או הונח בכוונה."
+     ]
+    },
+    {
+     "title": "סוגיה בעיון: יאוש שלא מדעת (כא ע\"ב–כב ע\"ב)",
+     "points": [
+      "השאלה: חפץ שאבד, והבעלים עדיין לא יודעים שאבד, אבל כשיידעו – יתייאשו (כגון חפץ בלי סימן). האם זה נחשב יאוש כבר עכשיו?",
+      "אביי: יאוש שלא מדעת – לא הוי יאוש (כי בשעת המציאה עדיין לא התייאש בפועל, ובאה לידו באיסור). רבא: הוי יאוש (כיוון שכשיידע יתייאש – נחשב שכבר התייאש).",
+      "הגמרא מעלה קושיות רבות על אביי ומיישבת; ההלכה כאביי – זהו אחד משישה המקרים שבהם ההלכה כאביי (סימן: יע\"ל קג\"ם, ו'י' היא יאוש שלא מדעת).",
+      "לכן פירות מפוזרים ומעות מפוזרות הם של המוצא – כי אדם ממשמש בכיסו בכל שעה ומרגיש מיד שנפל ממנו, וממילא כבר התייאש בפועל; ולא בגלל יאוש שלא מדעת.",
+      "נושא קשור (שימוש ברכוש חברו שלא ברשותו): מעשה באריס של מרי בר איסק שכיבד חכמים בפירות מן הפרדס, ונחלקו אם מותר לאכול; שאלת היחס בין 'ניחא ליה' (הבעלים יסכים בדיעבד) לבין גזל – נלמדת עם התוספות שבתוכנית."
+     ]
+    },
+    {
+     "title": "אלו חייב להכריז (כד ע\"ב–כה ע\"ב) וספק הינוח",
+     "points": [
+      "המשנה: מצא פירות בכלי או כלי כמות שהוא, מעות בכיס או כיס כמות שהוא, צבורי פירות, צבורי מעות, שלושה מטבעות זה על גב זה, כריכות ברשות היחיד, ככרות של בעל הבית, גיזי צמר הלקוחות מבית האומן, כדי יין וכדי שמן – הרי אלו חייב להכריז.",
+      "הטעם: בכולם יש סימן – הכלי, הכיס, המניין, המקום או צורת ההנחה – ולכן הבעלים לא מתייאשים.",
+      "שלושה מטבעות זה על גב זה – סימן הוא מניין המטבעות וצורת סידורם (למשל כמגדל), וזה מלמד שהונחו ולא נפלו.",
+      "משנה (כה ע\"ב): מצא אחר הגפה או אחר הגדר גוזלות מקושרים, או בשבילים שבשדות – לא ייגע בהם. זהו 'ספק הינוח': ייתכן שהבעלים הניחו אותם שם בכוונה ויחזרו לקחתם, ואם יטלם – יאבדו לבעלים את האפשרות לחזור ולמצוא אותם; ואין בהם סימן כדי להכריז.",
+      "מצא בגל ובכותל ישן – הרי אלו שלו (כי שייכים לאמוריים/לראשונים ואין להם תובעים); בכותל חדש – מחצי הכותל ולחוץ שלו, מחצי הכותל ולפנים של בעל הבית."
+     ]
+    },
+    {
+     "title": "סוגיה בעיון: זוטו של ים ולפנים משורת הדין (כד ע\"א–ע\"ב)",
+     "points": [
+      "ר' שמעון בן אלעזר (בברייתא): המציל מן הארי ומן הדוב ומזוטו של ים (גלי הים) ומזוטו של נהר – הרי אלו שלו, כי הבעלים התייאשו – גם אם יש בחפץ סימן.",
+      "הלימוד מן הפסוק 'אשר תאבד ממנו ומצאתה' – אבידה שאבודה ממנו ומצויה אצל כל אדם (שהבעלים עדיין מקווים להשיגה) חייב להחזיר; יצאה זו שאבודה ממנו ואינה מצויה אצל כל אדם.",
+      "לפנים משורת הדין: הגמרא מביאה מעשה באביו של שמואל שמצא חמורים במדבר והחזירם לבעליהם אחר שנים עשר חודש – לפנים משורת הדין (כלומר, אף על פי שמעיקר הדין לא היה חייב).",
+      "במקום שרוב העיר גויים ומצא אבידה – בדרך כלל הבעלים מתייאשים, אך יש לפעמים מקום להחזיר לפנים משורת הדין."
+     ]
+    },
+    {
+     "title": "משנת 'אף השמלה' (כז ע\"א) – מקור המצווה וסימנים דאורייתא",
+     "points": [
+      "הפסוק: 'וכן תעשה לחמרו וכן תעשה לשמלתו וכן תעשה לכל אבדת אחיך' (דברים כב, ג). המשנה: השמלה הייתה בכלל 'כל אבדת אחיך' – ולמה יצאה? להקיש אליה: מה שמלה מיוחדת שיש בה סימנים ויש לה תובעים, אף כל דבר שיש בו סימנים ויש לו תובעים – חייב להכריז.",
+      "'אשר תאבד' – לימוד שאבידה שאין בה שווה פרוטה אין חובה להשיבה (מחלוקת תנאים בדרשה).",
+      "איבעיא: סימנים דאורייתא או דרבנן? כלומר, האם התורה סומכת על סימנים לקבוע בעלות (ולהוציא ממון מהמוצא), או שזו תקנת חכמים.",
+      "בהמשך הסוגיה (מדברי רבא, כז ע\"ב) מוכיחים שסימנים דאורייתא מן הפסוק 'והיה עמך עד דרש אחיך אתו' (דברים כב, ב): וכי יעלה על הדעת שייתן לו לפני שידרשנו? אלא – דרשהו אם רמאי הוא או לא; ובמה בודקים? לאו בסימנים? – מכאן שהתורה סומכת על סימנים.",
+      "'סימן מובהק' (כגון נקב בצד אות פלונית) – לכל הדעות סומכים עליו, גם בדיני אישות (כגון זיהוי מת לצורך התרת עגונה). פוסקים בדורנו דנו אם צילומי שיניים ובדיקת DNA נחשבים סימן מובהק."
+     ]
+    },
+    {
+     "title": "דיני הכרזה, טיפול ושמירה באבידה (כח ע\"א–ל ע\"א)",
+     "points": [
+      "עד מתי חייב להכריז? ר' מאיר: עד שידעו בה שכניו. ר' יהודה: שלוש רגלים, ואחר הרגל האחרון עוד שבעה ימים (כדי שיחזור לביתו שלושה ימים, יבדוק יום אחד ויחזור שלושה ימים).",
+      "אמר את האבידה ולא אמר את סימניה – לא ייתן לו; ואם הוא רמאי – אף על פי שאמר סימניה לא ייתן לו.",
+      "כל דבר שעושה ואוכל (בהמה שעושה מלאכה) – יעשה ויאכל; ושאינו עושה ואוכל – יימכר (כדי שלא יפסיד הבעלים). מעות – ר' טרפון: ישתמש בהן, ולכן אם אבדו חייב באחריותן; ר' עקיבא: לא ישתמש, ולכן אינו חייב.",
+      "מצא ספרים – קורא בהם אחת לשלושים יום, ואם אינו יודע לקרוא – גוללם; מצא כסות – מנערה אחת לשלושים יום ושוטחה לצורכה אבל לא לכבודו.",
+      "שימוש בתפילין ובספר תורה של אחרים – נדון בגמרא אגב משנה זו."
+     ]
+    },
+    {
+     "title": "מצוות השבת אבידה – גבולות ושכר (ל ע\"א–לג ע\"ב)",
+     "points": [
+      "'והתעלמת' (דברים כב, א–ג) – פעמים שאתה מתעלם: זקן ואינה לפי כבודו – פטור מלהשיב; כהן והאבידה בבית הקברות – לא יטמא.",
+      "'השב תשיבם' – החזירה וברחה, אפילו מאה פעמים חייב להחזיר (הכפלת הפועל מלמדת על ריבוי).",
+      "שכר: אם היה בטל ממלאכתו בשעת ההשבה – לא יאמר תן לי סלע, אלא נותן לו שכרו כפועל בטל (משנה לא ע\"ב).",
+      "פריקה וטעינה: 'עזב תעזב עמו' – פריקה בחינם, טעינה בשכר (ר' שמעון: גם טעינה בחינם). הגמרא דנה אם צער בעלי חיים דאורייתא.",
+      "קדימויות (משנה לג ע\"א): אבידתו ואבידת אביו – שלו קודמת; אבידתו ואבידת רבו – שלו קודמת; אבידת אביו ואבידת רבו – של רבו קודמת, כי אביו הביאו לעולם הזה ורבו שלימדו חכמה מביאו לחיי העולם הבא. מקור קדימות שלו: 'אפס כי לא יהיה בך אביון' – אך הגמרא מזהירה: המקפיד יותר מדי על כך, סופו לבוא לידי כך."
+     ]
+    },
+    {
+     "title": "פרק המפקיד: שילם ולא רצה לישבע; שומר שמסר לשומר (לג ע\"ב–לו ע\"ב)",
+     "points": [
+      "המשנה: המפקיד אצל חברו בהמה או כלים ונגנבו או אבדו – אם שילם השומר ולא רצה לישבע, ונמצא הגנב – תשלומי כפל (ארבעה וחמישה בטבוח ומכור) לשומר, שהרי קנה אותם בתשלומו; אם נשבע ולא שילם – הכפל לבעלים.",
+      "סוגיה בעיון – שומר שמסר לשומר (לו ע\"א): רב – פטור (כי מסר לבן דעת); ר' יוחנן – חייב, כי המפקיד יכול לומר 'אין רצוני שיהא פקדוני ביד אחר' / 'אתה מהימן לי בשבועה, והלה אינו מהימן לי בשבועה'.",
+      "סוגיה בעיון – תחילתו בפשיעה וסופו באונס (לו ע\"ב): למשל שומר שהעלה את הבהמה לראשי צוקים ונפלה. האם השומר חייב, כיוון שתחילת המעשה הייתה פשיעה, אף שהנזק בפועל נגרם באונס? הגמרא דנה בכך, ובדף מב ע\"א נפסק: 'והלכתא תחלתו בפשיעה וסופו באונס – חייב'."
+     ]
+    },
+    {
+     "title": "המפקיד פירות (לח ע\"א) והמפקיד מעות (מב ע\"א)",
+     "points": [
+      "משנה: המפקיד פירות אצל חברו – הרי זה לא ייגע בהם, אפילו הם אובדים. רשב\"ג: מוכרם בפני בית דין, מפני שהוא כמשיב אבידה לבעלים.",
+      "טעם תנא קמא בגמרא (רב כהנא): 'אדם רוצה בקב שלו מתשעה קבין של חברו' – אדם מעדיף את פירותיו שלו; יש גם הסבר שחוששים שמא הבעלים עשו אותם תרומה ומעשר על פירות אחרים.",
+      "ירידה לנכסי שבוי – הגמרא דנה מתי מורידים קרוב לנכסי מי שנשבה כדי לשמור עליהם, ומתי חוששים שיחזיק בהם.",
+      "סוגיה בעיון – כדרך השומרים (המפקיד מעות, מב ע\"א): שומר חייב לשמור בדרך שבני אדם שומרים חפץ כזה. שמואל: כספים אין להם שמירה אלא בקרקע. שומר שקשר את המעות ותלאן מאחוריו – חייב, כי אין זו שמירה ראויה."
+     ]
+    },
+    {
+     "title": "פרק הזהב: הונאת דברים והלבנת פנים (נח ע\"ב–נט ע\"א)",
+     "points": [
+      "משנה: 'כשם שאונאה במקח וממכר כך אונאה בדברים': לא יאמר 'בכמה חפץ זה' כשאינו רוצה לקנות; לבעל תשובה לא יאמר 'זכור מעשיך הראשונים'; לבן גרים לא יאמר 'זכור מעשה אבותיך'. המקור: 'ולא תונו איש את עמיתו ויראת מאלהיך' (ויקרא כה, יז).",
+      "גדולה אונאת דברים מאונאת ממון: זה בגופו וזה בממונו; זה ניתן להישבון וזה לא ניתן להישבון; ובאונאת דברים נאמר 'ויראת מאלהיך' – כי רק ה' יודע את הכוונה.",
+      "המלבין פני חברו ברבים כאילו שופך דמים (האודם מסתלק ובא הלובן). 'נוח לו לאדם שיפיל עצמו לכבשן האש ואל ילבין פני חברו ברבים' – נלמד מתמר, שלא גילתה במפורש שיהודה הוא האב.",
+      "לעולם יהא אדם זהיר באונאת אשתו, שמתוך שדמעתה מצויה אונאתה קרובה; 'כל השערים ננעלו חוץ משערי אונאה'.",
+      "הונאת הגר: המאנה את הגר עובר בשלושה לאווין; בתורה הוזהרו על הגר במקומות רבים (ל\"ו, ויש אומרים מ\"ו)."
+     ]
+    },
+    {
+     "title": "סוגיה בעיון: תנורו של עכנאי – 'לא בשמים היא' (נט א–ב)",
+     "points": [
+      "המחלוקת: תנור שחתכו לחוליות ונתן חול בין חוליה לחוליה – ר' אליעזר מטהר, וחכמים מטמאים.",
+      "ר' אליעזר מביא ראיות על-טבעיות: החרוב נעקר ממקומו, אמת המים חוזרת לאחוריה, כותלי בית המדרש נוטים (ולא נפלו מפני כבוד ר' יהושע, ולא זקפו מפני כבוד ר' אליעזר), ובת קול יוצאת ואומרת שהלכה כמותו.",
+      "ר' יהושע: 'לא בשמים היא' (דברים ל, יב) – התורה כבר ניתנה בסיני, ואין משגיחים בבת קול, כי כתוב בתורה 'אחרי רבים להטות' (שמות כג, ב). אליהו מספר שהקב\"ה חייך ואמר 'נצחוני בני'.",
+      "בהמשך: מנדים את ר' אליעזר; ר' עקיבא לבוש שחורים מודיע לו בעדינות – כדי שלא יחרב העולם; פגיעה גדולה בעולם בעקבות צערו; רבן גמליאל בספינה מתפלל 'לא לכבודי עשיתי... אלא שלא ירבו מחלוקות בישראל'; אימא שלום – אשת ר' אליעזר ואחות רבן גמליאל – ופטירת רבן גמליאל.",
+      "המסר בהקשר הפרק: גם כשהרוב צודק בהלכה, הפגיעה ברגשות של אדם (הונאת דברים) חמורה מאוד."
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "q": "\"אלו מציאות שלו – מצא פירות מפוזרים, מעות מפוזרות...\" (בבא מציעא כא ע\"א). (א) מדוע מעות מפוזרות שייכות למוצא? (ב) כיצד מסבירה הגמרא דין זה לשיטת אביי הסובר יאוש שלא מדעת לא הוי יאוש?",
+     "a": "(א) כי אין בהן סימן, ולכן הבעלים מתייאשים מהן – אין להם דרך לתבוע אותן. (ב) לפי אביי יאוש שלא מדעת אינו יאוש, ולכן צריך לומר שבמעות מפוזרות הבעלים כבר יודעים שאבדו: 'אדם עשוי למשמש בכיסו בכל שעה ושעה', וממילא כבר הרגיש בנפילה והתייאש בפועל לפני שהמוצא הרים אותן. כך זה יאוש מדעת, ואין צורך להגיע למחלוקת."
+    },
+    {
+     "q": "הסבירו מהו 'ספק הינוח' על פי המשנה 'מצא אחר הגפה או אחר הגדר גוזלות מקושרים' (כה ע\"ב). מה הדין ומדוע?",
+     "a": "ספק הינוח – ספק אם החפץ נפל מבעליו או שהבעלים הניחו אותו שם בכוונה. גוזלות מקושרים מאחורי גדר – ייתכן שהבעלים הניחו אותם כדי לחזור ולקחת. הדין: לא ייגע בהם. אם ייקח אותם – הבעלים שיחזרו למקום לא ימצאו אותם, ומכיוון שאין בהם סימן, לא יוכלו לתבוע אותם בהכרזה; נמצא שהמוצא גורם לאבידתם."
+    },
+    {
+     "q": "\"איבעיא להו: סימנים דאורייתא או דרבנן\". (א) כיצד מוכיחה הגמרא (בהמשך דברי רבא) שסימנים דאורייתא? (ב) מהו 'סימן מובהק' ובמה הוא שונה מסימן רגיל?",
+     "a": "(א) מן הפסוק 'והיה עמך עד דרש אחיך אתו' – לא ייתכן שהכוונה שיחזיר לו לפני שיבקש; אלא – דרוש אותו (בדוק אותו) אם רמאי הוא או לא. הבדיקה נעשית באמצעות סימנים, ומכאן שהתורה עצמה סומכת על סימנים. (ב) סימן מובהק הוא סימן ייחודי מאוד שכמעט אין לחשוש שיימצא גם בחפץ אחר (בגמרא: נקב בצד אות פלונית). לכל הדעות סומכים עליו (גם לזיהוי מת להתיר אשתו), ואילו סימנים רגילים (כמו מידה או צבע) נתונים במחלוקת אם הם מדאורייתא."
+    },
+    {
+     "q": "\"עד מתי חייב להכריז?\" (כח ע\"א). הציגו את דעות ר' מאיר ור' יהודה והסבירו את טעמו של ר' יהודה.",
+     "a": "ר' מאיר: עד שידעו בה שכניו. ר' יהודה: שלוש רגלים, ואחר הרגל האחרון שבעה ימים. בזמן שבית המקדש היה קיים כל ישראל עלו לירושלים ברגלים, ושם הכריזו על אבידות. שבעה הימים שאחרי הרגל האחרון: שלושה ימים שיחזור לביתו, יום אחד שיבדוק אם חסר לו, ושלושה ימים לחזור לירושלים ולתבוע."
+    },
+    {
+     "q": "\"אבידתו ואבידת אביו – שלו קודמת... אבידת אביו ואבידת רבו – של רבו קודמת\" (לג ע\"א). (א) מה הטעם שאבידת רבו קודמת לאבידת אביו? (ב) מה המקור לכך ששלו קודמת, ומהי האזהרה שבגמרא?",
+     "a": "(א) אביו הביאו לעולם הזה, ורבו שלימדו חכמה מביאו לחיי העולם הבא. (ב) המקור: 'אפס כי לא יהיה בך אביון' (דברים טו, ד) – שלך קודם לשל כל אדם (שלא תגיע לעוני). אבל הגמרא מזהירה שאדם שמקפיד לנהוג כך בכל מצב (שלא לפנים משורת הדין), סופו לבוא לידי כך – כלומר, לא להפוך את הכלל לתירוץ להימנע מחסד."
+    },
+    {
+     "q": "\"שומר שמסר לשומר\" (לו ע\"א). הציגו את מחלוקת רב ור' יוחנן ואת הנימוק של ר' יוחנן.",
+     "a": "רב: שומר שמסר לשומר אחר – פטור (אם הפיקדון אבד באופן שהשומר השני פטור), כי מסר לבן דעת ושמירה הולמת. ר' יוחנן: חייב, כי המפקיד יכול לטעון 'אין רצוני שיהא פקדוני ביד אחר' – הוא בחר בשומר מסוים, ו'אתה מהימן לי בשבועה, והלה אינו מהימן לי בשבועה'."
+    },
+    {
+     "q": "\"תחילתו בפשיעה וסופו באונס\". הסבירו את המושג באמצעות דוגמה מן הגמרא, וכתבו מה נפסק להלכה.",
+     "a": "שומר שפשע בתחילה ובסוף אירע אונס – לדוגמה, העלה את הבהמה לראשי צוקים (מקום מסוכן, וזו פשיעה), ושם נפלה באופן שלא הייתה לו שליטה עליו (אונס). השאלה: האם השומר חייב בגלל הפשיעה הראשונית, אף שהנזק עצמו נגרם באונס? בגמרא (מב ע\"א) נפסק: 'והלכתא תחלתו בפשיעה וסופו באונס – חייב'."
+    },
+    {
+     "q": "\"גדול אונאת דברים מאונאת ממון\" (נח ע\"ב). הביאו שלושה נימוקים מן הגמרא.",
+     "a": "1. באונאת דברים נאמר 'ויראת מאלהיך', ובאונאת ממון לא נאמר (כי רק ה' יודע את כוונת הלב). 2. זה בגופו – וזה בממונו: הפגיעה בדברים פוגעת באדם עצמו. 3. זה ניתן להישבון – וזה לא ניתן להישבון: כסף אפשר להחזיר, ועלבון אי אפשר להחזיר."
+    },
+    {
+     "q": "תנורו של עכנאי (נט ע\"ב). (א) מה המשמעות של 'לא בשמים היא' בדברי ר' יהושע? (ב) מדוע לדעתכם סיפור זה מופיע דווקא בפרק העוסק בהונאת דברים?",
+     "a": "(א) התורה ניתנה בהר סיני לבני האדם, וההכרעה בהלכה נמסרה לחכמים לפי כללי הפסיקה, כגון 'אחרי רבים להטות', ולא לפי אותות או בת קול מן השמים. (ב) המשך הסיפור מתאר את הנידוי של ר' אליעזר ואת הצער שנגרם לו, ואת התוצאות הקשות (פגיעה בעולם, מות רבן גמליאל). המסר: גם כשהרוב צודק בהלכה, פגיעה בכבודו וברגשותיו של אדם היא חמורה מאוד – וזה בדיוק עניין הונאת דברים: 'כל השערים ננעלו חוץ משערי אונאה'."
+    },
+    {
+     "q": "קטע שלא נלמד (תרגול אנסין): \"המוצא כלי באשפה – אם מכוסה לא יגע בו, ואם מגולה נוטל ומכריז\". (א) מדוע יש הבדל בין כלי מכוסה לכלי מגולה? (ב) איזה עיקרון מן הסוגיות שלמדתם עומד מאחורי הדין 'לא יגע בו'?",
+     "a": "(א) כלי מכוסה (טמון) – כנראה שמישהו הניח אותו שם בכוונה כדי לשמור עליו, ולכן אינו אבידה כלל; כלי מגולה – כנראה נפל או נזרק בטעות, ולכן הוא אבידה שיש להחזיר באמצעות הכרזה. (ב) העיקרון של ספק הינוח / 'דבר שדרכו בהינוח' – אם יש לחשוש שהחפץ הונח בכוונה, אסור לקחת אותו, כי בכך גורמים לבעלים לאבד אותו (כמו בגוזלות מקושרים אחר הגפה)."
+    }
+   ],
+   "tips": [
+    "בחינת קיץ תשפ\"ו (6381) נכתבה על אותם דפים של בבא מציעא – פתרו אותה במלואה עם התשובון הרשמי.",
+    "4 מתוך 10 השאלות בחלק א' עוסקות בסוגיות בעיון – השקיעו בהן במיוחד (כולל המקורות המצורפים בחוברת הסוגיות).",
+    "הבחינה בנויה כך: 5 שאלות על אלו מציאות, 3 על המפקיד, 2 על הזהב. אם הספקתם פחות, ודאו שאתם שולטים היטב בפרק ב' כדי שיהיו לכם מספיק שאלות לבחירה (צריך 6).",
+    "בכל תשובה: הציגו את המקרה, את הדין ואת הטעם; ציינו במפורש 'לפי רש\"י' / 'לפי התוספות' כשמבקשים.",
+    "קטע שלא נלמד (16 נק'): תרגלו כל שבוע קטע גמרא קצר בלי פירוש – זיהוי שאלה-תשובה, 'מאי טעמא', 'איבעיא להו', 'תיקו', ומונחים ארמיים בסיסיים.",
+    "אין חומר עזר בבחינה – שננו את רשימת ד\"ה בתוספות שבתוכנית."
+   ],
+   "sources": [
+    "https://pop.education.gov.il/tchumey_daat/toshba/high-school/pedagogy-of-toshba/talmud-hova/",
+    "https://pop.education.gov.il/tchumey_daat/toshba/high-school/pedagogy-of-toshba/talmud-gmara-mandatory/",
+    "https://pop.education.gov.il/tchumey_daat/toshba/high-school/pedagogy-of-toshba/talmud-gmara/",
+    "https://pop.education.gov.il/tchumey_daat/toshba/high-school/pedagogy-of-toshba/matriculation-questionnaires/",
+    "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/sug6381-tashpav.pdf",
+    "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/High-School/talmud-bava-matsia-tashpaz.docx",
+    "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/tashpaz-6381.docx",
+    "https://meyda.education.gov.il/files/Pop/0files/toshba-hemed/sugyot-sukkah.pdf",
+    "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/6381.pdf"
+   ],
    "short": "תלמוד / תושבע\"פ",
    "color": "#a14a07"
   },
