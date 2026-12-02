@@ -95,6 +95,12 @@ def main():
     )
     out = HERE / "data.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    page = (HERE / "index.html").read_text()
+    blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    marker = '<script type="application/json" id="data">{}</script>'
+    assert marker in page
+    dist = HERE / "dist"; dist.mkdir(exist_ok=True)
+    (dist / "index.html").write_text(page.replace(marker, marker.replace("{}", blob)))
     print("wrote", out, len(subjects), "subjects", len(sched), "events", out.stat().st_size, "bytes")
 
 

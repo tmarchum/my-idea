@@ -98,6 +98,7 @@ footer{border-top:1px solid var(--line);padding-block:18px;font-size:14px;color:
 </style>
 </head>
 <body>
+<script type="application/json" id="data">{}</script>
 <div id="app"><div class="wrap" style="padding-block:40px">טוען את לוח הבחינות…</div></div>
 <script>
 {
@@ -220,7 +221,7 @@ function subject(id){
 }
 
 function route(){const h=location.hash.slice(1);if(h.startsWith('s-')){const id=h.slice(2);if(route.last!==id){tab='mikud';qi=0}route.last=id;subject(id)}else{route.last=null;home()}window.scrollTo(0,0)}
-fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{D=j;D.schedule.sort((a,b)=>a.date.localeCompare(b.date));window.addEventListener('hashchange',route);route()})
+const inl=document.getElementById('data');(inl&&inl.textContent.trim().length>2?Promise.resolve(JSON.parse(inl.textContent)):fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})).then(j=>{D=j;D.schedule.sort((a,b)=>a.date.localeCompare(b.date));window.addEventListener('hashchange',route);route()})
 .catch(e=>{app.innerHTML=`<div class="wrap" style="padding-block:40px">לא הצלחתי לטעון את הנתונים (${esc(e.message)}).</div>`});
 }
 </script>
