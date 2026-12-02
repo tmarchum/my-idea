@@ -1,0 +1,100 @@
+"""Builds portal/data.json from the official 2027 schedule and per-subject research files.
+
+Usage: python3 portal/build.py <research_dir>
+Each research file is <id>.json (see SUBJECTS below for ids).
+"""
+import json, sys, pathlib, datetime
+
+HERE = pathlib.Path(__file__).parent
+RES = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "subjects"
+
+SUBJECTS = [  # id, short label, colour
+    ("math3", "מתמטיקה", "#2457c5"),
+    ("english4", "אנגלית", "#0b7f70"),
+    ("tanach", "תנ\"ך", "#6d3fc6"),
+    ("talmud", "תלמוד / תושבע\"פ", "#a14a07"),
+    ("lashon", "לשון", "#0c6a82"),
+    ("history", "היסטוריה", "#4b6f12"),
+    ("sifrut", "ספרות", "#b8360f"),
+    ("ezrachut", "אזרחות", "#4a5568"),
+    ("machshevet", "מחשבת ישראל", "#a8185a"),
+]
+
+# Official Ministry schedule: winter final (21.10.2026), summer draft (29.11.2026).
+# (date, time, subject, session, label, note)
+SCHEDULE = [
+    ("2026-12-28", "13:00", "machshevet", "winter", "מחשבת ישראל דתי", ""),
+    ("2027-01-04", "", "lashon", "winter", "לשון (עברית ליהודים)", ""),
+    ("2027-01-11", "", "math3", "winter", "מתמטיקה — יום א׳", ""),
+    ("2027-01-12", "", "math3", "winter", "מתמטיקה — יום ב׳", ""),
+    ("2027-01-14", "13:00", "talmud", "winter", "תושבע\"פ / תלמוד", ""),
+    ("2027-01-18", "", "ezrachut", "winter", "אזרחות", ""),
+    ("2027-01-20", "", "english4", "winter", "אנגלית — יום א׳", ""),
+    ("2027-01-21", "", "english4", "winter", "אנגלית — יום ב׳", ""),
+    ("2027-01-25", "", "tanach", "winter", "תנ\"ך דתי", ""),
+    ("2027-02-01", "", "history", "winter", "היסטוריה דתי", ""),
+    ("2027-02-04", "13:00", "sifrut", "winter", "ספרות דתי", ""),
+    ("2027-05-09", "", "talmud", "summer", "תלמוד ותושבע\"פ", ""),
+    ("2027-05-17", "", "lashon", "summer", "לשון (עברית ליהודים)", ""),
+    ("2027-05-20", "", "tanach", "summer", "תנ\"ך", ""),
+    ("2027-05-26", "", "math3", "summer", "מתמטיקה", ""),
+    ("2027-05-31", "", "english4", "summer", "אנגלית (חלק מהשאלונים)", "ביום זה גם אנגלית ודיפלומטיה"),
+    ("2027-06-01", "", "english4", "summer", "אנגלית", ""),
+    ("2027-06-06", "", "history", "summer", "היסטוריה", ""),
+    ("2027-06-09", "", "machshevet", "summer", "מחשבת ישראל דתי", ""),
+    ("2027-06-17", "", "sifrut", "summer", "ספרות", ""),
+    ("2027-06-24", "", "ezrachut", "summer", "אזרחות", ""),
+    ("2027-07-05", "", "lashon", "moedB", "מועד ב׳ — שפת אם (עברית)", ""),
+    ("2027-07-07", "", "english4", "moedB", "מועד ב׳ — אנגלית", ""),
+    ("2027-07-08", "", "math3", "moedB", "מועד ב׳ — מתמטיקה", ""),
+]
+
+
+def main():
+    subjects = []
+    for sid, short, color in SUBJECTS:
+        f = RES / f"{sid}.json"
+        if not f.exists():
+            print("missing", f)
+            continue
+        s = json.loads(f.read_text())
+        s.update(id=sid, short=short, color=color)
+        subjects.append(s)
+    have = {s["id"] for s in subjects}
+    sched = []
+    for date, time, sid, session, label, note in SCHEDULE:
+        if sid not in have:
+            continue
+        s = next(x for x in subjects if x["id"] == sid)
+        key = {"winter": "winter", "summer": "summer", "moedB": "moedB"}[session]
+        codes, times = [], []
+        for q in s.get("questionnaires", []):
+            v = q.get(key) or ""
+            if q.get("grade11") and v.startswith(date):
+                codes.append(str(q["code"]))
+                if len(v) > 10:
+                    times.append(v[11:16])
+        sched.append(dict(date=date, time=time or (min(times) if times else ""), subject=sid,
+                          session=session, label=label, note=note,
+                          codes=", ".join(codes)))
+    data = dict(
+        updated=datetime.date.today().strftime("%d.%m.%Y"),
+        range=["2026-12-01", "2027-07-15"],
+        summerStart="2027-05-01", winterEnd="2027-02-10",
+        labels=dict(winter="2027-01-18", summer="2027-05-28", moedB="2027-07-06"),
+        disclaimer="לוח החורף סופי (21.10.2026); לוח הקיץ טיוטה (29.11.2026).",
+        sources=[
+            dict(t="לוח חורף תשפ\"ז", url="https://meyda.education.gov.il/files/Exams/LuachWinExams2027HOURS.xlsx"),
+            dict(t="לוח קיץ תשפ\"ז (טיוטה)", url="https://meyda.education.gov.il/files/Exams/LuachSumExams2027Tyota.pdf"),
+            dict(t="פורטל הורים", url="https://parents.education.gov.il/gov-education/school/matriculation/dates"),
+        ],
+        schedule=sched,
+        subjects=subjects,
+    )
+    out = HERE / "data.json"
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1))
+    print("wrote", out, len(subjects), "subjects", len(sched), "events", out.stat().st_size, "bytes")
+
+
+if __name__ == "__main__":
+    main()

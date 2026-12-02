@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בגרויות י"א תשפ"ז</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool for a yeshiva high-school student: calm, clear, encouraging
+   IDEA the exam season as a road of stations — a printed school-year planner with tchelet ink
+   PICTURE a full-width timeline Dec→Jul: every exam a station, today marked, next exam counted down large
+   COLOUR white ground, ink #121826, tchelet blue #1f5fbf dominant, pale tchelet fields, coral #e5484d for "next/urgent"
+   TYPE Frank Ruhl Libre (Hebrew display, traditional) + Assistant (text)
+   LAYOUT laptop: title row + countdown, timeline band full width, then exam list | subject cards; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1420);--ink:light-dark(#121826,#e9eef7);--mute:light-dark(#566176,#9aa6ba);--t:light-dark(#1f5fbf,#7fb0ff);--tf:light-dark(#e8f0fc,#16233a);--line:light-dark(#d7dfeb,#26334a);--card:light-dark(#ffffff,#131c2b);--acc:#e5484d;--ok:light-dark(#1d7a4f,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Frank Ruhl Libre",Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:var(--t)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--t);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header.top{background:var(--t);color:#fff}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;padding-block:26px 22px}
+header.top h1{font-size:clamp(30px,5vw,48px);font-weight:900}
+header.top p{margin:6px 0 0;opacity:.9}
+.next{background:rgba(255,255,255,.12);border-radius:14px;padding:12px 18px;text-align:center;min-width:200px}
+.next b{display:block;font:900 clamp(40px,7vw,64px)/1 "Frank Ruhl Libre",serif}
+.next span{font-size:15px}
+.band{background:var(--tf);padding-block:18px 8px}
+.fig{position:relative;height:190px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Assistant,sans-serif;paint-order:stroke;stroke:var(--tf);stroke-width:4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute);padding-block:6px 10px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-inline-end:5px;vertical-align:-1px}
+main{padding-block:28px 60px}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:30px;margin-bottom:12px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.seg button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--t);color:#fff;border-color:var(--t)}
+.ex{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ex .d{font:700 26px/1 "Frank Ruhl Libre",serif;white-space:nowrap;text-align:center;width:3.4em}
+.ex .d small{display:block;font:600 13px/1.4 Assistant,sans-serif;color:var(--mute)}
+.ex.past{opacity:.45}
+.ex.soon .d{color:var(--acc)}
+.ex .n{font-weight:700}
+.ex .m{font-size:14px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:1px 8px;margin-inline-start:6px;background:var(--tf);color:var(--t)}
+.tag.b{background:color-mix(in srgb,var(--acc) 15%,transparent);color:var(--acc)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;border-top:6px solid var(--c)}
+.card:hover{border-color:var(--c)}
+.card h3{font-size:22px}
+.card p{margin:6px 0 0;font-size:14px;color:var(--mute)}
+.bar{height:6px;background:var(--tf);border-radius:3px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--c)}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+/* subject page */
+.sh{background:var(--c);color:#fff}
+.sh .wrap{padding-block:22px}
+.sh a{color:#fff;font-size:15px}
+.sh h1{font-size:clamp(32px,5vw,48px);font-weight:900;margin-top:6px}
+.sh p{margin:8px 0 0;max-width:70ch;opacity:.95}
+.tabs{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px}
+.tabs button{flex:none;border:0;background:none;color:var(--mute);padding:10px 14px;border-radius:10px;font-weight:700;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--tf);color:var(--t)}
+.pane{padding-block:24px 60px;max-width:900px}
+.q{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px;background:var(--card)}
+.q h3{font-size:20px;margin-bottom:6px}
+.q ul{margin:0;padding-inline-start:20px}
+.q li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:start;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+td.nw{white-space:nowrap}
+.scroll{overflow-x:auto}
+.flash{border:2px solid var(--line);border-radius:16px;padding:22px;background:var(--card);margin-bottom:14px}
+.flash .qq{font-size:19px;font-weight:600;white-space:pre-wrap}
+.flash .aa{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);white-space:pre-wrap}
+.flash .aa[hidden]{display:none}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{border:1px solid var(--t);background:var(--t);color:#fff;border-radius:10px;padding:9px 16px;min-height:44px;font-weight:700}
+.btn.o{background:none;color:var(--t)}
+.btn.k{background:var(--ok);border-color:var(--ok)}
+.st{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:2px 8px}
+.st.g{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.st.y{background:color-mix(in srgb,#d08700 18%,transparent);color:light-dark(#8a5a00,#ffc34d)}
+.empty{color:var(--mute);font-style:italic}
+footer{border-top:1px solid var(--line);padding-block:18px;font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l) ": ";color:var(--mute);font-weight:600}.stack td:empty{display:none}.fig{height:150px}}
+@media(prefers-reduced-motion:no-preference){.now-dot{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.35}}}
+</style>
+</head>
+<body>
+<div id="app"><div class="wrap" style="padding-block:40px">טוען את לוח הבחינות…</div></div>
+<script>
+{
+const app=document.getElementById('app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const DAYS=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
+const MON=['ינו׳','פבר׳','מרץ','אפר׳','מאי','יוני','יולי','אוג׳','ספט׳','אוק׳','נוב׳','דצמ׳'];
+const day0=d=>{const x=new Date(d);x.setHours(0,0,0,0);return x};
+const today=day0(new Date());
+const fmt=d=>`${d.getDate()}.${d.getMonth()+1}`;
+let D=null,filter=store.get('flt','all'),known=store.get('known',{});
+const subj=id=>D.subjects.find(s=>s.id===id);
+const isUrl=u=>/^https:\/\//.test(u||'');
+
+function timeline(svg){
+  const draw=()=>{
+    const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
+    const ev=D.schedule;const a=day0(D.range[0]),b=day0(D.range[1]);
+    const L=24,R=24,y=H*0.52;
+    const x=d=>W-R-(day0(d)-a)/(b-a)*(W-L-R); // RTL: time flows right→left
+    let s=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="var(--t)" stroke-width="3" stroke-linecap="round"/>`;
+    for(let m=new Date(a.getFullYear(),a.getMonth()+1,1);m<=b;m=new Date(m.getFullYear(),m.getMonth()+1,1)){
+      const X=x(m);s+=`<line x1="${X}" x2="${X}" y1="${y-8}" y2="${y+8}" stroke="var(--t)" stroke-width="2"/>`;
+      if(W>=520||m.getMonth()%2===0)s+=`<text x="${X}" y="${H-10}" text-anchor="middle" font-size="14" fill="var(--mute)">${MON[m.getMonth()]}</text>`;
+    }
+    s+=`<rect x="${x(D.summerStart)}" y="${y-22}" width="${Math.max(0,x(D.winterEnd)-x(D.summerStart))}" height="44" fill="none"/>`;
+    const seen={};
+    ev.forEach((e,i)=>{
+      const X=x(e.date),k=e.date;const n=seen[k]=(seen[k]||0)+1;
+      const c=subj(e.subject)?.color||'var(--t)';const past=day0(e.date)<today;
+      s+=`<a href="#s-${e.subject}"><circle cx="${X}" cy="${y-(n-1)*16}" r="${W<520?6:8}" fill="${c}" stroke="var(--tf)" stroke-width="2" opacity="${past?.35:1}"><title>${esc(fmt(new Date(e.date))+' '+e.label)}</title></circle></a>`;
+    });
+    const nx=D.schedule.find(e=>day0(e.date)>=today);
+    if(nx){const X=x(nx.date);s+=`<line x1="${X}" x2="${X}" y1="${y+12}" y2="${y+34}" stroke="var(--acc)" stroke-width="2"/><text x="${X}" y="${y+50}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--acc)">הבאה: ${esc(subj(nx.subject)?.short||nx.label)}</text>`}
+    if(today>=a&&today<=b){const X=x(today);s+=`<circle class="now-dot" cx="${X}" cy="${y}" r="5" fill="var(--ink)"/><text x="${X}" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">היום</text><line x1="${X}" x2="${X}" y1="30" y2="${y-6}" stroke="var(--ink)" stroke-dasharray="3 3"/>`}
+    const lab=(d,t)=>`<text x="${x(d)}" y="22" text-anchor="middle" font-size="14" font-weight="700" fill="var(--t)">${t}</text>`;
+    if(W>=520){s+=lab(D.labels.winter,'מועד חורף')+lab(D.labels.summer,'מועד קיץ')+lab(D.labels.moedB,'מועד ב׳')}
+    svg.innerHTML=s;
+  };
+  const ro=new ResizeObserver(draw);ro.observe(svg);draw();
+}
+
+function progress(s){const n=(s.practice||[]).length;if(!n)return 0;const k=known[s.id]||{};return Math.round(Object.values(k).filter(Boolean).length/n*100)}
+
+function home(){
+  const nx=D.schedule.find(e=>day0(e.date)>=today);
+  const days=nx?Math.round((day0(nx.date)-today)/864e5):null;
+  const evs=D.schedule.filter(e=>filter==='all'||e.session===filter);
+  const segs=[['all','הכל'],['winter','חורף'],['summer','קיץ'],['moedB','מועד ב׳']];
+  app.innerHTML=`
+  <header class="top"><div class="wrap">
+    <div><h1>לוח הבגרויות שלי · י"א תשפ"ז</h1><p>ישיבה תיכונית · מתמטיקה 3 יח"ל · אנגלית 4 נק׳ · מקצועות ממ"ד</p></div>
+    ${nx?`<div class="next"><span>הבחינה הבאה בעוד</span><b>${days===0?'היום':days}</b><span>${days===0?'':'ימים · '}${esc(nx.label)} · ${fmt(new Date(nx.date))}</span></div>`:''}
+  </div></header>
+  <div class="band"><div class="wrap"><div class="fig"><svg id="tl" role="img" aria-label="ציר זמן של הבחינות"></svg></div>
+  <div class="legend">${D.subjects.map(s=>`<span><i style="background:${s.color}"></i>${esc(s.short)}</span>`).join('')}</div></div></div>
+  <main class="wrap"><div class="grid">
+    <section><h2>מועדי הבחינות</h2>
+      <div class="seg" role="group" aria-label="סינון מועד">${segs.map(([k,t])=>`<button data-f="${k}" aria-pressed="${filter===k}">${t}</button>`).join('')}</div>
+      ${evs.map(e=>{const d=new Date(e.date),p=day0(d)<today,soon=!p&&(day0(d)-today)/864e5<=14;
+        return `<div class="ex ${p?'past':''} ${soon?'soon':''}"><div class="d">${fmt(d)}<small>יום ${DAYS[d.getDay()]}${e.time?' · '+esc(e.time):''}</small></div>
+        <div><a class="n" href="#s-${e.subject}">${esc(e.label)}</a><span class="tag ${e.session==='moedB'?'b':''}">${{winter:'חורף',summer:'קיץ',moedB:'מועד ב׳'}[e.session]}</span>
+        ${e.codes?`<div class="m">שאלונים: ${esc(e.codes)}</div>`:''}${e.note?`<div class="m">${esc(e.note)}</div>`:''}</div></div>`}).join('')}
+      <p class="note">מקור: ${D.sources.map(s=>`<a href="${esc(s.url)}">${esc(s.t)}</a>`).join(' · ')}. ${esc(D.disclaimer)}</p>
+    </section>
+    <section><h2>המקצועות</h2>
+      <div class="cards">${D.subjects.map(s=>{const p=progress(s);return `<a class="card" style="--c:${s.color}" href="#s-${s.id}"><h3>${esc(s.name)}</h3>
+      <p>${(s.past_exams||[]).length} בחינות קודמות · ${(s.practice||[]).length} שאלות תרגול</p>
+      <div class="bar" title="שליטה בתרגול ${p}%"><i style="width:${p}%"></i></div></a>`}).join('')}</div>
+      <p class="note">הפס בכל כרטיס מראה כמה משאלות התרגול סימנת "יודע". ההתקדמות נשמרת בדפדפן הזה בלבד.</p>
+    </section>
+  </div></main>
+  <footer><div class="wrap">עודכן ${esc(D.updated)} · המועדים כפופים לשינויים של משרד החינוך — יש לוודא מול בית הספר.</div></footer>`;
+  timeline(document.getElementById('tl'));
+  app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{filter=b.dataset.f;store.set('flt',filter);home()});
+}
+
+const TABS=[['mikud','מיקוד החומר'],['exams','בחינות קודמות'],['study','סיכומים'],['practice','תרגול'],['info','מבנה ומועדים']];
+let tab='mikud',qi=0;
+function subject(id){
+  const s=subj(id);if(!s){location.hash='';return}
+  app.innerHTML=`<div class="sh" style="--c:${s.color};background:${s.color}"><div class="wrap"><a href="#">→ חזרה ללוח</a><h1>${esc(s.name)}</h1><p>${esc(s.overview)}</p></div></div>
+  <nav class="tabs"><div class="wrap" role="tablist">${TABS.map(([k,t])=>`<button role="tab" data-t="${k}" aria-selected="${tab===k}">${t}</button>`).join('')}</div></nav>
+  <div class="wrap"><div class="pane" id="pane"></div></div>`;
+  app.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;subject(id)});
+  const P=document.getElementById('pane');app.querySelector('[aria-selected=true]')?.scrollIntoView({block:'nearest',inline:'center'});
+  if(tab==='mikud'){const m=s.mikud||{};
+    const st={official_2027:['g','מיקוד רשמי לתשפ"ז'],same_as_2026:['g','רשמי: זהה לתשפ"ו'],not_published:['y','מיקוד תשפ"ז טרם פורסם']}[m.status]||['y','לא ידוע'];
+    P.innerHTML=`<h2>${esc(m.title||'מיקוד החומר')}</h2><p><span class="st ${st[0]}">${st[1]}</span> ${m.year?esc(m.year):''}</p>
+    ${m.notes?`<p>${esc(m.notes)}</p>`:''}
+    ${(m.items||[]).length?`<div class="q"><ul>${m.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`:'<p class="empty">אין פירוט נושאים.</p>'}
+    ${isUrl(m.url)?`<p><a class="btn o" href="${esc(m.url)}">למסמך המיקוד הרשמי (PDF)</a></p>`:''}`}
+  if(tab==='exams'){const ex=s.past_exams||[];
+    P.innerHTML=`<h2>בחינות בגרות קודמות</h2><p>הקבצים הרשמיים ממאגר משרד החינוך. מומלץ לפתור בזמן אמת, ורק אז לבדוק.</p>
+    ${ex.length?`<div class="scroll"><table class="stack"><thead><tr><th>מועד</th><th>שאלון</th><th>בחינה</th><th>תשובות / מחוון</th></tr></thead><tbody>
+    ${ex.map(e=>`<tr><td>${esc(e.label)}</td><td class="nw">${esc(e.code)}</td><td>${isUrl(e.url)?`<a href="${esc(e.url)}">פתח PDF</a>`:''}</td><td>${isUrl(e.answers_url)?`<a href="${esc(e.answers_url)}">פתח</a>`:'<span class="empty">לא פורסם רשמית</span>'}</td></tr>`).join('')}
+    </tbody></table></div>`:'<p class="empty">לא נמצאו בחינות.</p>'}
+    ${s.exam_structure?`<h3 style="margin-top:22px;font-size:22px">מבנה הבחינה</h3><p>${esc(s.exam_structure)}</p>`:''}`}
+  if(tab==='study'){P.innerHTML=`<h2>סיכומים והסברים</h2>${(s.study||[]).map(x=>`<div class="q"><h3>${esc(x.title)}</h3><ul>${(x.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')||'<p class="empty">אין עדיין סיכומים.</p>'}
+    ${(s.tips||[]).length?`<div class="q"><h3>טיפים לבחינה</h3><ul>${s.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}`}
+  if(tab==='practice'){const qs=s.practice||[];if(!qs.length){P.innerHTML='<p class="empty">אין שאלות.</p>';return}
+    qi=Math.min(qi,qs.length-1);const k=known[s.id]||{};const q=qs[qi];
+    P.innerHTML=`<h2>תרגול · שאלה ${qi+1} מתוך ${qs.length}</h2><p>שליטה: ${progress(s)}% ${k[qi]?'<span class="st g">סימנת: יודע</span>':''}</p>
+    <div class="flash"><div class="qq">${esc(q.q)}</div><div class="aa" id="aa" hidden>${esc(q.a)}</div>
+    <div class="row"><button class="btn" id="show">הצג תשובה</button><button class="btn k" id="ok">יודע ✓</button><button class="btn o" id="no">עוד לא</button></div></div>
+    <div class="row"><button class="btn o" id="prev">→ הקודמת</button><button class="btn o" id="nxt">הבאה ←</button></div>`;
+    const mark=v=>{known[s.id]={...(known[s.id]||{}),[qi]:v};store.set('known',known);qi=(qi+1)%qs.length;subject(id)};
+    P.querySelector('#show').onclick=()=>{const a=P.querySelector('#aa');a.hidden=!a.hidden};
+    P.querySelector('#ok').onclick=()=>mark(true);P.querySelector('#no').onclick=()=>mark(false);
+    P.querySelector('#prev').onclick=()=>{qi=(qi-1+qs.length)%qs.length;subject(id)};P.querySelector('#nxt').onclick=()=>{qi=(qi+1)%qs.length;subject(id)}}
+  if(tab==='info'){const qs=s.questionnaires||[];const evs=D.schedule.filter(e=>e.subject===s.id);
+    P.innerHTML=`<h2>השאלונים והמועדים</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>שאלון</th><th>שם</th><th>י"א</th><th>סוג</th><th>משך</th><th>הערות</th></tr></thead><tbody>
+    ${qs.map(q=>`<tr><td class="nw">${esc(q.code)}</td><td>${esc(q.name)}</td><td>${q.grade11?'כן':'—'}</td><td>${q.kind==='internal'?'פנימי':'חיצוני'}</td><td class="nw">${esc(q.duration||'')}</td><td>${esc(q.notes||'')}</td></tr>`).join('')}
+    </tbody></table></div>
+    <h3 style="margin-top:22px;font-size:22px">מועדים בתשפ"ז</h3>
+    ${evs.map(e=>{const d=new Date(e.date);return `<div class="ex"><div class="d">${fmt(d)}<small>יום ${DAYS[d.getDay()]}</small></div><div><b>${esc(e.label)}</b><div class="m">${esc(e.codes||'')} ${esc(e.time||'')}</div></div></div>`}).join('')}
+    ${(s.sources||[]).length?`<p class="note">מקורות: ${s.sources.filter(isUrl).map(u=>`<a href="${esc(u)}">${esc(u.replace(/^https:\/\//,'').slice(0,60))}</a>`).join(' · ')}</p>`:''}`}
+}
+
+function route(){const h=location.hash.slice(1);if(h.startsWith('s-')){const id=h.slice(2);if(route.last!==id){tab='mikud';qi=0}route.last=id;subject(id)}else{route.last=null;home()}window.scrollTo(0,0)}
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{D=j;D.schedule.sort((a,b)=>a.date.localeCompare(b.date));window.addEventListener('hashchange',route);route()})
+.catch(e=>{app.innerHTML=`<div class="wrap" style="padding-block:40px">לא הצלחתי לטעון את הנתונים (${esc(e.message)}).</div>`});
+}
+</script>
+</body>
+</html>
