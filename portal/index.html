@@ -93,7 +93,9 @@ td.nw{white-space:nowrap}
 .st.y{background:color-mix(in srgb,#d08700 18%,transparent);color:light-dark(#8a5a00,#ffc34d)}
 .sol>summary,.qs>summary{cursor:pointer;padding:8px 0;min-height:44px}
 .qs{border-top:1px solid var(--line);padding:2px 0}
-.qs .aa{white-space:pre-wrap;padding:6px 0 12px;line-height:1.7}
+.m{white-space:normal}
+.ml{text-align:right;unicode-bidi:plaintext}
+.qs .aa{padding:6px 0 12px;line-height:1.7}
 .empty{color:var(--mute);font-style:italic}
 footer{border-top:1px solid var(--line);padding-block:18px;font-size:14px;color:var(--mute)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l) ": ";color:var(--mute);font-weight:600}.stack td:empty{display:none}.fig{height:150px}}
@@ -108,6 +110,12 @@ footer{border-top:1px solid var(--line);padding-block:18px;font-size:14px;color:
 const app=document.getElementById('app');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const HEB=/[֐-׿]/;
+const MRUN=/[A-Za-z0-9_^√·÷×=+\-−*.,()%\/≈≤≥<>'°²³⁴⁵⁶⁷⁸⁹ ]*[=^√·÷×≈][A-Za-z0-9_^√·÷×=+\-−*.,()%\/≈≤≥<>'°²³⁴⁵⁶⁷⁸⁹ ]*/g;
+const mathTxt=t=>String(t??'').split('\n').map(l=>{
+  if(!HEB.test(l))return `<div dir="ltr" class="ml">${esc(l)||'&nbsp;'}</div>`;
+  let o='',i=0;l.replace(MRUN,(m,at)=>{const s=m.trim();if(s.length<3)return m;const st=at+m.indexOf(s);o+=esc(l.slice(i,st))+`<bdi dir="ltr">${esc(s)}</bdi>`;i=st+s.length;return m});
+  return `<div>${o+esc(l.slice(i))}</div>`}).join('');
 const DAYS=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
 const MON=['ינו׳','פבר׳','מרץ','אפר׳','מאי','יוני','יולי','אוג׳','ספט׳','אוק׳','נוב׳','דצמ׳'];
 const day0=d=>{const x=new Date(d);x.setHours(0,0,0,0);return x};
@@ -202,14 +210,14 @@ function subject(id){
     </tbody></table></div>`:'<p class="empty">לא נמצאו בחינות.</p>'}
     ${ex.some(e=>e.solution)?`<h3 style="margin-top:26px;font-size:24px">פתרונות מלאים</h3><p>פתרון מלא, צעד אחר צעד. נסה לפתור לבד קודם, ורק אז לפתוח.</p>
     ${ex.filter(e=>e.solution).map(e=>`<details class="q sol"><summary><b>${esc(e.label)}</b> · שאלון ${esc(e.code)} · ${e.solution.length} שאלות</summary>
-    ${e.solution.map(x=>`<details class="qs"><summary><b>${esc(x.n)}</b> — ${esc(x.title)}</summary><div class="aa">${esc(x.solution)}</div></details>`).join('')}</details>`).join('')}`:''}
+    ${e.solution.map(x=>`<details class="qs"><summary><b>${esc(x.n)}</b> — ${esc(x.title)}</summary><div class="aa m">${mathTxt(x.solution)}</div></details>`).join('')}</details>`).join('')}`:''}
     ${s.exam_structure?`<h3 style="margin-top:22px;font-size:22px">מבנה הבחינה</h3><p>${esc(s.exam_structure)}</p>`:''}`}
   if(tab==='study'){P.innerHTML=`<h2>סיכומים והסברים</h2>${(s.study||[]).map(x=>`<div class="q"><h3>${esc(x.title)}</h3><ul>${(x.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')||'<p class="empty">אין עדיין סיכומים.</p>'}
     ${(s.tips||[]).length?`<div class="q"><h3>טיפים לבחינה</h3><ul>${s.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}`}
   if(tab==='practice'){const qs=s.practice||[];if(!qs.length){P.innerHTML='<p class="empty">אין שאלות.</p>';return}
     qi=Math.min(qi,qs.length-1);const k=known[s.id]||{};const q=qs[qi];
     P.innerHTML=`<h2>תרגול · שאלה ${qi+1} מתוך ${qs.length}</h2><p>שליטה: ${progress(s)}% ${k[qi]?'<span class="st g">סימנת: יודע</span>':''}</p>
-    <div class="flash"><div class="qq">${esc(q.q)}</div><div class="aa" id="aa" hidden>${esc(q.a)}</div>
+    <div class="flash"><div class="qq m">${mathTxt(q.q)}</div><div class="aa m" id="aa" hidden>${mathTxt(q.a)}</div>
     <div class="row"><button class="btn" id="show">הצג תשובה</button><button class="btn k" id="ok">יודע ✓</button><button class="btn o" id="no">עוד לא</button></div></div>
     <div class="row"><button class="btn o" id="prev">→ הקודמת</button><button class="btn o" id="nxt">הבאה ←</button></div>`;
     const mark=v=>{known[s.id]={...(known[s.id]||{}),[qi]:v};store.set('known',known);qi=(qi+1)%qs.length;subject(id)};
