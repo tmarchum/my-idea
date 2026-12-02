@@ -67,6 +67,11 @@ def main():
         for e in s.get("past_exams", []):
             if e.get("url") in sols:
                 e["solution"] = sols[e["url"]]
+    for s in subjects:
+        if s["id"] == "machshevet":
+            s["solution_note"] = ("אלה תשובות לדוגמה שנכתבו בלי מחוון רשמי (משרד החינוך לא פרסם). "
+                                  "הרעיונות הכלליים נכונים, אבל ניסוח המקורות והדימויים עשוי להיות שונה מהחוברת — "
+                                  "בכל מקום שמסומן 'הערה לתלמיד' יש לבדוק מול החוברת או המורה.")
     have = {s["id"] for s in subjects}
     sched = []
     for date, time, sid, session, label, note in SCHEDULE:

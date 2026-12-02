@@ -209,6 +209,7 @@ function subject(id){
     ${ex.map(e=>`<tr><td>${esc(e.label)}</td><td class="nw">${esc(e.code)}</td><td>${isUrl(e.url)?`<a href="${esc(e.url)}">פתח PDF</a>`:''}</td><td>${isUrl(e.answers_url)?`<a href="${esc(e.answers_url)}">פתח</a>`:'<span class="empty">לא פורסם רשמית</span>'}</td><td>${e.solution?'✓ למטה':''}</td></tr>`).join('')}
     </tbody></table></div>`:'<p class="empty">לא נמצאו בחינות.</p>'}
     ${ex.some(e=>e.solution)?`<h3 style="margin-top:26px;font-size:24px">פתרונות מלאים</h3><p>פתרון מלא, צעד אחר צעד. נסה לפתור לבד קודם, ורק אז לפתוח.</p>
+    ${s.solution_note?`<p class="q" style="border-color:#d08700"><b>שים לב:</b> ${esc(s.solution_note)}</p>`:''}
     ${ex.filter(e=>e.solution).map(e=>`<details class="q sol"><summary><b>${esc(e.label)}</b> · שאלון ${esc(e.code)} · ${e.solution.length} שאלות</summary>
     ${e.solution.map(x=>`<details class="qs"><summary><b>${esc(x.n)}</b> — ${esc(x.title)}</summary><div class="aa m">${mathTxt(x.solution)}</div></details>`).join('')}</details>`).join('')}`:''}
     ${s.exam_structure?`<h3 style="margin-top:22px;font-size:22px">מבנה הבחינה</h3><p>${esc(s.exam_structure)}</p>`:''}`}
