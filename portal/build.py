@@ -60,6 +60,13 @@ def main():
                      questionnaires=[], mikud={}, past_exams=[], study=[], practice=[])
         s.update(id=sid, short=short, color=color)
         subjects.append(s)
+    sols = {}
+    for f in sorted(RES.glob("sol_*.json")):
+        sols.update(json.loads(f.read_text()))
+    for s in subjects:
+        for e in s.get("past_exams", []):
+            if e.get("url") in sols:
+                e["solution"] = sols[e["url"]]
     have = {s["id"] for s in subjects}
     sched = []
     for date, time, sid, session, label, note in SCHEDULE:
