@@ -60,6 +60,13 @@ def main():
                      questionnaires=[], mikud={}, past_exams=[], study=[], practice=[])
         s.update(id=sid, short=short, color=color)
         subjects.append(s)
+    keys = {}
+    for f in sorted(RES.glob("keys_*.json")):
+        keys.update(json.loads(f.read_text()))
+    for s in subjects:
+        for e in s.get("past_exams", []):
+            if not e.get("answers_url") and keys.get(e.get("url")):
+                e["answers_url"] = keys[e["url"]]
     sols = {}
     for f in sorted(RES.glob("sol_*.json")):
         sols.update(json.loads(f.read_text()))
