@@ -11,6 +11,8 @@
   "summer": "2027-05-28",
   "moedB": "2027-07-06"
  },
+ "track": "מסלול רגיל",
+ "pdf": false,
  "disclaimer": "לוח החורף סופי (21.10.2026); לוח הקיץ טיוטה (29.11.2026).",
  "sources": [
   {
@@ -133,7 +135,7 @@
    "session": "summer",
    "label": "תנ\"ך",
    "note": "",
-   "codes": "2381, 2325"
+   "codes": "2381"
   },
   {
    "date": "2027-05-26",
@@ -146,21 +148,12 @@
   },
   {
    "date": "2027-05-31",
-   "time": "2027-",
-   "subject": "english4",
-   "session": "summer",
-   "label": "אנגלית (חלק מהשאלונים)",
-   "note": "ביום זה גם אנגלית ודיפלומטיה",
-   "codes": "16382"
-  },
-  {
-   "date": "2027-06-01",
    "time": "",
    "subject": "english4",
    "session": "summer",
-   "label": "אנגלית",
-   "note": "",
-   "codes": ""
+   "label": "אנגלית — Module C",
+   "note": "שאלוני אנגלית מתחלקים בין 31.5 ל־1.6 — לוודא את היום של שאלון 16382 בלוח הסופי",
+   "codes": "16382"
   },
   {
    "date": "2027-06-06",
@@ -169,7 +162,7 @@
    "session": "summer",
    "label": "היסטוריה",
    "note": "",
-   "codes": "29281, 29215, 29225"
+   "codes": "29281"
   },
   {
    "date": "2027-06-09",
@@ -178,7 +171,7 @@
    "session": "summer",
    "label": "מחשבת ישראל דתי",
    "note": "",
-   "codes": "38181, 38115"
+   "codes": "38181"
   },
   {
    "date": "2027-06-17",
@@ -187,7 +180,7 @@
    "session": "summer",
    "label": "ספרות",
    "note": "",
-   "codes": "9181, 9115"
+   "codes": "9181"
   },
   {
    "date": "2027-06-24",
@@ -196,7 +189,7 @@
    "session": "summer",
    "label": "אזרחות",
    "note": "",
-   "codes": "34271, 34225, 34215"
+   "codes": "34271"
   },
   {
    "date": "2027-07-05",
@@ -690,7 +683,8 @@
     "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2026/6/pitron-035371-00-HEB.pdf"
    ],
    "short": "מתמטיקה",
-   "color": "#2457c5"
+   "color": "#2457c5",
+   "my_code": "35371"
   },
   {
    "id": "english4",
@@ -1226,7 +1220,8 @@
     "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/16471.pdf"
    ],
    "short": "אנגלית",
-   "color": "#0b7f70"
+   "color": "#0b7f70",
+   "my_code": "16382"
   },
   {
    "id": "tanach",
@@ -1927,7 +1922,8 @@
     "https://meyda.education.gov.il/sheeloney_bagrut/2026/6/HEB/2381.pdf"
    ],
    "short": "תנ\"ך",
-   "color": "#6d3fc6"
+   "color": "#6d3fc6",
+   "my_code": "2381"
   },
   {
    "id": "talmud",
@@ -2623,7 +2619,8 @@
    ],
    "questionnaires_note": "",
    "short": "תלמוד / תושבע\"פ",
-   "color": "#a14a07"
+   "color": "#a14a07",
+   "my_code": "6381"
   },
   {
    "id": "lashon",
@@ -3318,7 +3315,8 @@
     "https://meyda.education.gov.il/sheeloney_bagrut/pitronot_bagrut/2026/6/pitron-011281-00-HEB.pdf"
    ],
    "short": "לשון",
-   "color": "#0c6a82"
+   "color": "#0c6a82",
+   "my_code": "11281"
   },
   {
    "id": "history",
@@ -4082,7 +4080,8 @@
     "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/HistoryMmd/26h-35-2.pdf"
    ],
    "short": "היסטוריה",
-   "color": "#4b6f12"
+   "color": "#4b6f12",
+   "my_code": "29281"
   },
   {
    "id": "sifrut",
@@ -4731,7 +4730,8 @@
     "https://meyda.education.gov.il/files/Mazkirut_Pedagogit%5CSifrutMmd/TshuvonSummerTashpav.pdf"
    ],
    "short": "ספרות",
-   "color": "#b8360f"
+   "color": "#b8360f",
+   "my_code": "9181"
   },
   {
    "id": "ezrachut",
@@ -5444,7 +5444,8 @@
     "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/ezrachut/maskanotwintertashpavold.pdf"
    ],
    "short": "אזרחות",
-   "color": "#4a5568"
+   "color": "#4a5568",
+   "my_code": "34271"
   },
   {
    "id": "machshevet",
@@ -6120,6 +6121,7 @@
    ],
    "short": "מחשבת ישראל",
    "color": "#a8185a",
+   "my_code": "38181",
    "solution_note": "בחינות חורף תשפ\"ו (38181) וקיץ תשפ\"ה (38115) נבדקו מול התשובונים הרשמיים של הפיקוח ומסומנות ✓. בשאר הבחינות אין עדיין תשובון רשמי — התשובות לדוגמה, ובכל מקום שמסומן 'הערה לתלמיד' יש לבדוק מול החוברת או המורה."
   }
  ]

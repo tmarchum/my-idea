@@ -3,7 +3,7 @@
 Usage: python3 portal/build.py <research_dir>
 Each research file is <id>.json (see SUBJECTS below for ids).
 """
-import json, sys, pathlib, datetime
+import json, sys, pathlib, datetime, re
 
 HERE = pathlib.Path(__file__).parent
 RES = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "subjects"
@@ -19,6 +19,10 @@ SUBJECTS = [  # id, short label, colour
     ("ezrachut", "אזרחות", "#4a5568"),
     ("machshevet", "מחשבת ישראל", "#a8185a"),
 ]
+
+# Regular track (מתווה רגיל) — the grade-11 external questionnaire per subject.
+MY_CODE = dict(math3="35371", english4="16382", tanach="2381", talmud="6381", lashon="11281",
+               history="29281", sifrut="9181", ezrachut="34271", machshevet="38181")
 
 # Official Ministry schedule: winter final (21.10.2026), summer draft (29.11.2026).
 # (date, time, subject, session, label, note)
@@ -36,8 +40,7 @@ SCHEDULE = [
     ("2027-05-17", "", "lashon", "summer", "לשון (עברית ליהודים)", ""),
     ("2027-05-20", "", "tanach", "summer", "תנ\"ך", ""),
     ("2027-05-26", "", "math3", "summer", "מתמטיקה", ""),
-    ("2027-05-31", "", "english4", "summer", "אנגלית (חלק מהשאלונים)", "ביום זה גם אנגלית ודיפלומטיה"),
-    ("2027-06-01", "", "english4", "summer", "אנגלית", ""),
+    ("2027-05-31", "", "english4", "summer", "אנגלית — Module C", "שאלוני אנגלית מתחלקים בין 31.5 ל־1.6 — לוודא את היום של שאלון 16382 בלוח הסופי"),
     ("2027-06-06", "", "history", "summer", "היסטוריה", ""),
     ("2027-06-09", "", "machshevet", "summer", "מחשבת ישראל דתי", ""),
     ("2027-06-17", "", "sifrut", "summer", "ספרות", ""),
@@ -58,7 +61,13 @@ def main():
             print("missing", f)
             s = dict(name=short, overview="התוכן למקצוע הזה עדיין בהכנה ויתווסף בקרוב.",
                      questionnaires=[], mikud={}, past_exams=[], study=[], practice=[])
-        s.update(id=sid, short=short, color=color)
+        s.update(id=sid, short=short, color=color, my_code=MY_CODE[sid])
+        ex = RES / f"extra_{sid}.json"
+        if ex.exists():
+            x = json.loads(ex.read_text())
+            s["practice"] = s.get("practice", []) + x.get("practice_more", [])
+            s["hot_topics"] = x.get("hot_topics", [])
+            s["glossary"] = sorted(x.get("glossary", []), key=lambda g: g["term"].lower())
         subjects.append(s)
     keys = {}
     for f in sorted(RES.glob("keys_*.json")):
@@ -88,9 +97,9 @@ def main():
         codes, times = [], []
         for q in s.get("questionnaires", []):
             v = q.get(key) or ""
-            if q.get("grade11") and v.startswith(date):
+            if str(q.get("code")) == MY_CODE[sid] and v.startswith(date):
                 codes.append(str(q["code"]))
-                if len(v) > 10:
+                if re.fullmatch(r"\d\d:\d\d", v[11:16]):
                     times.append(v[11:16])
         sched.append(dict(date=date, time=time or (min(times) if times else ""), subject=sid,
                           session=session, label=label, note=note,
@@ -100,6 +109,8 @@ def main():
         range=["2026-12-01", "2027-07-15"],
         summerStart="2027-05-01", winterEnd="2027-02-10",
         labels=dict(winter="2027-01-18", summer="2027-05-28", moedB="2027-07-06"),
+        track="מסלול רגיל",
+        pdf=(HERE / "dist" / "pdf").is_dir(),
         disclaimer="לוח החורף סופי (21.10.2026); לוח הקיץ טיוטה (29.11.2026).",
         sources=[
             dict(t="לוח חורף תשפ\"ז", url="https://meyda.education.gov.il/files/Exams/LuachWinExams2027HOURS.xlsx"),
