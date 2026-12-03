@@ -95,6 +95,7 @@ td.nw{white-space:nowrap}
 .qs{border-top:1px solid var(--line);padding:2px 0}
 .m{white-space:normal}
 .ml{text-align:right;unicode-bidi:plaintext}
+.pl{unicode-bidi:plaintext;text-align:start}
 .qs .aa{padding:6px 0 12px;line-height:1.7}
 .empty{color:var(--mute);font-style:italic}
 footer{border-top:1px solid var(--line);padding-block:18px;font-size:14px;color:var(--mute)}
@@ -115,7 +116,7 @@ const MRUN=/[A-Za-z0-9_^√·÷×=+\-−*.,()%\/≈≤≥<>'°²³⁴⁵⁶⁷�
 const mathTxt=t=>String(t??'').split('\n').map(l=>{
   if(!HEB.test(l))return `<div dir="ltr" class="ml">${esc(l)||'&nbsp;'}</div>`;
   let o='',i=0;l.replace(MRUN,(m,at)=>{const s=m.trim();if(s.length<3)return m;const st=at+m.indexOf(s);o+=esc(l.slice(i,st))+`<bdi dir="ltr">${esc(s)}</bdi>`;i=st+s.length;return m});
-  return `<div>${o+esc(l.slice(i))}</div>`}).join('');
+  return `<div class="pl">${o+esc(l.slice(i))}</div>`}).join('');
 const DAYS=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
 const MON=['ינו׳','פבר׳','מרץ','אפר׳','מאי','יוני','יולי','אוג׳','ספט׳','אוק׳','נוב׳','דצמ׳'];
 const day0=d=>{const x=new Date(d);x.setHours(0,0,0,0);return x};
@@ -211,7 +212,7 @@ function subject(id){
     ${ex.some(e=>e.solution)?`<h3 style="margin-top:26px;font-size:24px">פתרונות מלאים</h3><p>פתרון מלא, צעד אחר צעד. נסה לפתור לבד קודם, ורק אז לפתוח.</p>
     ${s.solution_note?`<p class="q" style="border-color:#d08700"><b>שים לב:</b> ${esc(s.solution_note)}</p>`:''}
     ${ex.filter(e=>e.solution).map(e=>`<details class="q sol"><summary><b>${esc(e.label)}</b> · שאלון ${esc(e.code)} · ${e.solution.length} שאלות</summary>
-    ${e.solution.map(x=>`<details class="qs"><summary><b>${esc(x.n)}</b> — ${esc(x.title)}</summary><div class="aa m">${mathTxt(x.solution)}</div></details>`).join('')}</details>`).join('')}`:''}
+    ${e.solution.map(x=>`<details class="qs"><summary><b>${esc(x.n)}</b> — <bdi>${esc(x.title)}</bdi></summary><div class="aa m">${mathTxt(x.solution)}</div></details>`).join('')}</details>`).join('')}`:''}
     ${s.exam_structure?`<h3 style="margin-top:22px;font-size:22px">מבנה הבחינה</h3><p>${esc(s.exam_structure)}</p>`:''}`}
   if(tab==='study'){P.innerHTML=`<h2>סיכומים והסברים</h2>${(s.study||[]).map(x=>`<div class="q"><h3>${esc(x.title)}</h3><ul>${(x.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')||'<p class="empty">אין עדיין סיכומים.</p>'}
     ${(s.tips||[]).length?`<div class="q"><h3>טיפים לבחינה</h3><ul>${s.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}`}
